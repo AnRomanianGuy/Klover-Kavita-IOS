@@ -10,19 +10,22 @@ reading on foldables.
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-and%20UIKit-0A84FF?logo=swift&logoColor=white)](#building)
 [![Works with Kavita](https://img.shields.io/badge/works%20with-Kavita-1f6feb)](https://www.kavitareader.com/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
-[![Status](https://img.shields.io/badge/status-solo%20project%2C%20in%20active%20development-orange)](#not-done-yet)
+[![Status](https://img.shields.io/badge/status-solo%20project%2C%20in%20active%20development-orange)](#roadmap)
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G8U22C9CH6)
 
-<img src="docs/media/home.jpg" alt="Home" width="190"> <img src="docs/media/library.jpg" alt="Library" width="190"> <img src="docs/media/series.jpg" alt="A series" width="190"> <img src="docs/media/book.jpg" alt="An EPUB" width="190">
+<a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-IPA%20from%20Releases-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download the IPA from Releases" height="48"></a>
+
+<img src="docs/media/hero.gif" alt="Klover showing the library, a series, and a comic in the reader" width="300">
 
 </div>
 
 Klover is an unofficial app for people who run their own Kavita server. It opens manga, comics, webtoons, EPUB books and
-PDFs, keeps your progress in sync with the server, works offline, and shows two pages on a foldable iPhone.
+PDFs, keeps your progress in sync with the server, works offline, and shows two pages on a foldable.
 
-It is the iOS version of my [Android app](https://github.com/AnRomanianGuy/Klover-Kavita-Android), made to look and
-feel like it belongs on an iPhone: SwiftUI and UIKit, no third-party packages, no web views, and the new Liquid Glass
-look on iOS 26 and later (iOS 18 to 25 get the same screens with the system's earlier materials).
+It is the iPhone version of my [Android app](https://github.com/AnRomanianGuy/Klover-Kavita-Android). I wanted the same
+readers, the same offline reading and the same quiet little garden of clovers on an iPhone, and I wanted the rest of the
+app to look like it belongs there: SwiftUI and UIKit, no third-party packages, no web views (the EPUB reader draws its
+own pages), and the Liquid Glass look on iOS 26 and later, with the earlier system materials on iOS 18 to 25.
 
 Klover is not affiliated with Kavita. You need a Kavita server to use it, or you can try the built-in demo library.
 
@@ -30,83 +33,173 @@ Klover was built with an AI coding assistant, [Claude Code](https://claude.com/c
 test it and review every change, but a large share of the code was written by the assistant. See
 [AI assistance](#ai-assistance).
 
+## What's new in 1.0
+
+This is the first release. What is in it:
+
+- **Three readers.** Comics and manga, webtoons, and EPUB and PDF books, with sync to your Kavita server and offline
+  downloads.
+- **An EPUB reader that draws its own pages.** It reads the book's HTML and CSS and sets the text with Core Text: lists,
+  tables with spanning cells, SVG, floated pictures and drop caps with the text flowing round them, generated text,
+  small capitals, superscripts, and vertical text in columns from the right.
+- **Foldable layouts.** Stood like a laptop, the page sits above the fold and the controls below it. Held open like a
+  book, EPUBs show two pages with a spine and turn with a real page curl, and comics show two pages.
+- **A demo library.** No server? Tap *Try the Demo Library* on the sign-in screen for sample comics, a webtoon, a book and
+  a PDF, kept inside the app, with no network. It also has a book that exercises the EPUB reader.
+- **MangaDex and AniList, off until you turn them on.** Real volume covers and chapter names from MangaDex, and progress
+  tracking on AniList.
+- **Chapters inside one file.** A volume that is a single file is split into its chapters from the names of its pages.
+- **The garden.** A clover for every chapter you finish, badges, a weekly goal, a reading streak, a year in reading card,
+  and an estimate of the time left that learns how fast you read.
+- **Profiles, backup and about a hundred settings,** in English and Romanian.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/media/reader-epub.gif" alt="Reading an EPUB book with the app's own text reader, with the time left and the streak" width="260"><br><sub>EPUB reader, time left and streak</sub></td>
+    <td align="center" width="33%"><img src="docs/media/engine.gif" alt="A book that tests the EPUB reader: lists, a table, drop caps, SVG and vertical text" width="260"><br><sub>The EPUB reader and a book's own styles</sub></td>
+    <td align="center" width="33%"><img src="docs/media/tabbar.gif" alt="The tab bar getting a little smaller as the library scrolls" width="260"><br><sub>The tab bar gives way as you scroll</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3"><img src="docs/media/fold-book.gif" alt="A foldable held open like a book, with two pages of an EPUB turning with a page curl" width="420"><br><sub>Held open like a book, two pages turn over the spine (the hinge is simulated in this clip)</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="docs/media/themes.gif" alt="Changing the accent colour and the light and dark theme in Settings" width="260"><br><sub>Themes</sub></td>
+    <td align="center" width="33%"><img src="docs/media/series.jpg" alt="A series page with a wash of the cover's colour behind it" width="260"><br><sub>A series, with the colour of its cover</sub></td>
+    <td align="center" width="33%"><img src="docs/media/vertical.jpg" alt="Vertical Japanese text in columns from the right" width="260"><br><sub>Vertical text, experimental</sub></td>
+  </tr>
+</table>
+
+## Features
+
+**Library**
+- Home with continue reading, recently updated and recently added, and a Continue card for the chapter you were on.
+- Quiet notices for new chapters on Want to read and for finished downloads, each one switch in Settings. They are made on
+  the phone, with no push service.
+- Library with search, sorting, filters (genre, tags, people, rating, status), unread-only, and an All, Manga, Comics or
+  Books switch. A Want to read shelf synced with Kavita.
+- Several profiles: sign in to more than one account or Kavita server, each with its own name, picture, downloads and
+  statistics. (Showing several servers together as one library is not done yet.)
+- Series page with summary, tags, progress, volumes, chapters and specials, tinted with the colour of the cover. A volume
+  with several chapters opens a sheet with its chapters and what is next. Hold a cover for a quick view with open, mark
+  read, download and Want to read.
+- Covers drawn for books, chapters and PDFs that have none, and a placeholder while a shelf loads.
+
+**Readers**
+- Comics and manga: swipe or tap to turn pages, pinch and double-tap to zoom, left-to-right or right-to-left (remembered
+  per series), single or double page. Webtoon mode for tall strips, with optional auto-scroll and a progress rail at the
+  edge. Direction and webtoon mode are picked per series from its tags, language and page shapes. Trim white borders,
+  auto contrast and a contrast and brightness touch-up, remembered per series.
+- EPUB is laid out by the app itself, not a web view: paged columns, text size, line spacing, letter and word spacing,
+  text weight, side, top and bottom margins, justification, hyphenation, four typefaces (Serif, Sans, Mono and
+  OpenDyslexic) or your own font file, and the App, Paper, Sepia, Dark, Black and your own page colours, for every book or
+  for one series. It follows much of the book's own CSS (alignment, indents, margins, colours, small capitals, text
+  transforms, list styles, page breaks, tables with spanning cells and pictures inside them, SVG pictures, pictures
+  inside a line of text, floated pictures and drop caps with the text flowing round them, and text added with `::before`,
+  `::after` and `::first-letter`), with a switch to turn that off.
+- Search inside an EPUB across all its sections, and highlights in four colours with notes, kept per account and in the
+  backup. A highlight is stored as a place in the text and its words, so it survives a change of font or screen size.
+- Bookmarks, footnotes that open in a small sheet, a contents list, selecting text to copy, look up, share or have read
+  aloud, and a scrubber that moves through the whole book.
+- Experimental vertical text for EPUB: columns from the right, upright Chinese, Japanese and Korean, and English as
+  upright letters or on its side. Pages turn from the right. Off by default.
+- Read aloud for EPUB with the system voice, in the language of the book. It highlights the sentence, follows along on the
+  page, and keeps going with the screen off, with controls on the lock screen. Speed and a sleep timer included.
+- PDF through PDFKit.
+- Slide, fade, instant or flip page turns. Bookmarks with notes, and a history of finished chapters.
+- An optional info bar with the title, progress, battery and clock, one for each kind of reader, and a warm tint that takes
+  the blue light out of the reader, for reading at night.
+- Progress is sent to Kavita as you read. Marks made while the server is unreachable are kept and sent later.
+
+**Foldables**
+- Held open like a book: EPUBs show two pages side by side with a spine between them and turn like the pages of a book,
+  and comics show two pages.
+- Stood like a laptop (tabletop): the page sits above the fold and the controls below it, with a slider, the chapter
+  buttons and big Previous and Next buttons.
+- Folded shut or straight: back to the normal layout, with your place kept.
+- It reads the hinge with `UIHingeInteraction` (iOS 27.1 and later), counting the phone as bent under 170 degrees, like the
+  Android app. The system gives only the angle, so the fold is taken to run through the middle of the long side of the
+  screen. See [Known issues](#known-issues).
+
+**Offline**
+- Download a chapter, a volume, the unread chapters or a whole series. Wi-Fi-only option, one to several downloads at once,
+  and optional delete after reading.
+- Smart downloads fetch the next few chapters while you read.
+- Downloaded files open in the normal readers with no connection, and the position is sent when the server is back.
+- Downloads belong to the account that made them.
+
+**Reading stats**
+- A time-left estimate that learns how fast you read each kind of content and shows a range until it is accurate.
+- A reading streak, a weekly goal, a stats screen, and a clover garden where each finished chapter grows a clover (three
+  leaves common, five rare), with badges. Skimming a chapter does not count. All of it can be turned off, and incognito
+  reading records nothing.
+- A year in reading recap card you can share as a picture.
+
+**Accounts and settings**
+- Sign in with a password or an API key.
+- Backup of stats, bookmarks, highlights and settings to one file you export yourself, restored into whichever account you
+  are signed in as. The file never contains your sign-in.
+- Theme (system, light, dark, true black), accent colours or a custom hue, corner shape, typeface, motion, haptics, tap
+  zones, start tab, how much the tab bar shrinks as you scroll, and more.
+- Optional seasonal decorations (Halloween, St. Patrick's Day, Christmas and New Year). They never change your colours,
+  leave the reader alone, and have one off switch.
+- A bug report you build on the phone and paste into an issue yourself. It shows you the whole text first and sends
+  nothing.
+
+Klover is in English and Romanian.
+
+## Privacy
+
+- Your sign-in is kept in the iOS Keychain.
+- No analytics, ads or crash reporting. The app talks to your Kavita server and nothing else, apart from optional lookups
+  you can turn off:
+  - Chapter names for single-file volumes, from MangaDex's public catalogue. Only the series title and volume number are
+    sent, and only for manga, comic and light novel libraries.
+  - Volume covers from MangaDex, for a volume whose own cover is missing or only a page. The series title is sent to find
+    the series, and the pictures come from MangaDex's image server, which sees your IP address like any website does.
+  - AniList tracking, only if you connect your account. AniList is told the series title (to find the entry) and where you
+    are in it, for series you link, never in incognito.
+- New chapter notices are off until you turn them on. The check is made by the phone, asks your Kavita server for the Want
+  to read shelf and compares it with what it saw last time. iOS decides when a background check runs.
+- Incognito reading sends no progress, keeps nothing on the device, and teaches the time-left estimate nothing.
+- Data saver loads no covers from the server and shows drawn ones instead, and asks MangaDex for nothing.
+- The bug report in Settings, About is made on the phone only when you tap the button, and you read it before you copy it.
+  It holds versions, how the app was installed, phone and settings, and the last crash and failed requests with no
+  address, query or id in them. It leaves out the server address unless you switch that on, and your username, password,
+  API key, names and reading history. Klover never sends it. It can still hold something private that Klover could not
+  know about, so read it before you post it in a public issue. What you share is your responsibility.
+- The in-app version is in Settings, About, Privacy, and the policy is in [docs/privacy-policy.html](docs/privacy-policy.html).
+
+## Requirements
+
+- **iOS 18.0 or newer**, on an iPhone or an iPad. The foldable layouts need a foldable iPhone running iOS 27.1 or newer.
+  The Liquid Glass look is iOS 26 and later; iOS 18 to 25 get the system's earlier materials.
+- A Kavita server your phone can reach. If your Kavita version behaves oddly, open an issue with the version number.
+- When you connect to a server on your home network, iOS asks once to let Klover find devices on the local network.
+
 ## How to get it
 
 Have an Android? Check out the [Android app](https://github.com/AnRomanianGuy/Klover-Kavita-Android).
 
-**An IPA from Releases.** Download `Klover-<version>.ipa` from the
-[Releases](../../releases) page. It is **not signed**: put it on your iPhone with a sideloading tool that signs it with
-your own Apple ID, such as [AltStore](https://altstore.io/), [Sideloadly](https://sideloadly.io/) or Xcode's *Devices and
-Simulators* window. A free Apple ID's apps stop opening after seven days and have to be signed again.
+<a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-IPA%20from%20Releases-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download the IPA from Releases" height="48"></a>
 
-**Build it yourself.** Open `Klover.xcodeproj` in Xcode, choose your team under *Signing & Capabilities*, plug in your
-phone and run. See [Building](#building).
+Download `Klover-1.0.ipa` from the [Releases page](../../releases). The IPA is **not signed**: put it on your iPhone with a
+sideloading tool that signs it with your own Apple ID, and your data stays on the phone.
 
-**TestFlight.** Not yet. If it opens, the link will be here.
+- **AltStore** ([altstore.io](https://altstore.io/)) installs it and signs it again every week for you, while your
+  computer is on the same Wi-Fi.
+- **Sideloadly** ([sideloadly.io](https://sideloadly.io/)) installs an IPA from your computer with your Apple ID.
+- **Xcode:** *Window, Devices and Simulators*, then drag the IPA onto your phone, or build it yourself (below).
 
-No server? On the sign-in screen tap **Try the Demo Library**. It opens a small library kept inside the app, with sample
-comics, a webtoon, a book and a PDF, and needs no network.
+A free Apple ID's apps stop opening after seven days and have to be signed again. Updates are manual: sign the new IPA
+over the old one and your data stays. Release notes for every version are on the Releases page.
 
-## Screenshots
+- **Build it yourself.** Open `Klover.xcodeproj` in Xcode, choose your team under *Signing & Capabilities*, plug in your
+  phone and run. See [Building](#building).
+- **TestFlight and the App Store.** Not yet. If they open, the link will be here.
 
-<p>
-<img src="docs/media/comic.jpg" alt="The comic reader" width="190">
-<img src="docs/media/vertical.jpg" alt="Vertical Japanese text in the EPUB reader" width="190">
-</p>
-
-## Features
-
-- **Libraries.** Home with a continue-reading carousel and recent shelves, Library and Want to Read with search, filters,
-  sort and a library chooser, and a series page with its volumes, chapters and specials, a summary, tags, and a soft wash
-  of the cover's colour. Hold a cover for quick actions.
-- **Comics and manga.** Paged reading with two-page spreads, right-to-left, zoom, tap zones, and page turns that slide,
-  fade, flip like paper or are instant. Trim white borders, turn grey scans white, and touch up contrast and brightness.
-- **Webtoons.** A smooth vertical strip with zoom, auto-scroll and a progress rail at the edge.
-- **EPUB books, drawn by the app.** Klover has its own EPUB reader: it reads the book's HTML and CSS and sets the pages
-  with Core Text, with no web view. Fonts (including your own TTF or OTF), margins, themes, hyphenation, justification, search,
-  highlights and notes, bookmarks, footnotes, contents, read aloud, and a scrubber across the whole book. It handles
-  the book's own styles, lists, tables with spanning cells, SVG, floated pictures and drop caps with the text flowing
-  round them, text added with `::before` and `::after`, small capitals, superscripts, and vertical text in columns from
-  the right (Chinese, Japanese and Korean stand upright; English can be upright or on its side).
-- **PDFs** with PDFKit.
-- **Sync and offline.** Your place is saved to the server as you read, and kept and sent again if the connection drops.
-  Download a volume, a chapter or a whole series, over Wi-Fi only if you like, and read it without a connection.
-- **Chapters inside a file.** A volume that is one file is split into its chapters from the names of its pages, or from
-  MangaDex page counts when you turn that on.
-- **Profiles.** Several accounts and servers, each with its own downloads and statistics, with photos and shapes.
-- **A reading garden.** A clover for every chapter you finish, badges, a weekly goal, a reading streak, statistics, and a
-  year in reading card you can share.
-- **AniList.** Optional progress tracking.
-- **MangaDex.** Optional real volume covers and chapter names; only the series title and volume number are sent.
-- **Made to be adjusted.** About a hundred settings, a backup you export yourself, a diagnostic report you can copy,
-  seasonal decorations you can turn off, and a tab bar that gets a little smaller as you scroll.
-- **Languages.** English and Romanian.
-
-### On a foldable iPhone
-
-Klover reads the hinge (iOS 27.1 and later, `UIHingeInteraction`) and has two layouts, as the Android app does:
-
-- **Tabletop.** Stood like a laptop, the page stays in the upper half and everything that would cover it (where you are,
-  a slider, the chapters, big Previous and Next buttons, the info bar) is in the lower half.
-- **Book.** Held open like a book, EPUBs show two pages with a spine in the middle and turn with the curl of a real
-  book, and comics show two pages.
-
-The system reports only how open the hinge is, not where the fold lies, so Klover takes the fold to run through the
-middle of the long side of the screen: a window wider than it is tall is a book, a taller one is a tabletop. This has
-not been tried on a real foldable. See [Known issues](#known-issues).
-
-## Privacy
-
-Klover has no analytics, no ads and no tracking, and sends nothing to me. Your sign-in is kept in the iOS Keychain.
-Progress, history, bookmarks, highlights, notes, statistics, downloads and settings stay on your phone. It talks to the
-Kavita server you give it, and, only if you turn them on, to AniList (your reading progress) and MangaDex (a series
-title and a volume number). The in-app version is in Settings, About, Privacy, and the policy is in
-[docs/privacy-policy.html](docs/privacy-policy.html).
-
-## Requirements
-
-- iOS 18.0 or later. The foldable layouts need a foldable iPhone running iOS 27.1 or later.
-- A Kavita server, or the demo library.
+No server? On the sign-in screen tap **Try the Demo Library**. It needs no network.
 
 ## Building
 
@@ -118,64 +211,164 @@ open Klover-Kavita-IOS/Klover.xcodeproj
 ```
 
 Choose your team in *Signing & Capabilities*, then run. Always run a **signed** build: the Keychain needs it, and the app
-cannot keep your sign-in without it. There are no packages to fetch.
+cannot keep your sign-in without it. There are no packages to fetch. From a terminal:
+
+```sh
+# a debug build for the simulator
+xcodebuild -project Klover.xcodeproj -scheme Klover -destination 'platform=iOS Simulator,name=iPhone 18 Pro' build
+
+# an unsigned release build for a device, which is what the IPA is made from
+xcodebuild -project Klover.xcodeproj -scheme Klover -configuration Release -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build
+```
+
+To make the IPA, copy the built `Klover_Kavita.app` into a folder named `Payload` and zip it:
+`mkdir Payload && cp -R Klover_Kavita.app Payload/Klover.app && zip -qry Klover-1.0.ipa Payload`.
 
 - **AniList** needs your own client id (anilist.co/settings/developer, redirect `klover://anilist-auth`): set the
   `ANILIST_CLIENT_ID` build setting. Tracking is off without one.
+- **The demo library** is `Klover/Core/Demo/DemoLibrary.swift`, a small Kavita that lives inside the app, ported from the
+  fake server I use to test the Android app. It also has a style-test book (series 35) and a one-file omnibus (series 34).
 - **Strings** are in `Klover/Localizable.xcstrings`. `Tools/make_localizable.py` builds the Romanian text from the Android
   app's strings, and `Tools/extra-ro.json` holds the lines that only exist here.
-- **The demo library** is `Klover/Core/Demo/DemoLibrary.swift`, a small Kavita that lives inside the app, ported from the
-  fake server I use to test the Android app. It also has a style-test book (series 35) that exercises the EPUB engine.
+
+Built with Swift 6, SwiftUI and UIKit, Core Text and Core Graphics for the EPUB reader, PDFKit, AVFoundation and Natural
+Language for read aloud, MetricKit for crash records, and CryptoKit. No third-party packages. There are no automated
+tests yet: I check changes on simulators, against the demo library and a mock server.
 
 ```
 Klover/App         the app and its state
-Klover/Core        network, downloads, history, the demo library, the EPUB parts that are not drawing
+Klover/Core        network, downloads, history, the demo library, MangaDex, the hinge
 Klover/UI          the screens, including the readers and the EPUB engine (UI/Reader/Book/Native)
+Tools              the string tools
+docs               the privacy policy and the pictures in this file
 ```
 
-## Not done yet
+`PORTING.md` lists what was ported from the Android app and what was not.
 
-What the Android app has that this one does not, yet:
+## Roadmap
 
-- Home-screen widgets (they need a widget extension).
-- Merging profiles from different servers into one library; only Kavita is supported as a server.
-- Guided view (reading a comic panel by panel).
-- Hand-set read marks for chapters inside one file (here the read state follows the pages you have read).
-- Touch-up and trimming for PDFs, and thumbnails for the files in a volume.
-- Volume-button page turns.
-- The menus and sheets of the app are not yet kept off the fold on a foldable.
+Done so far: the three readers, offline downloads with smart downloads, foldable book and tabletop layouts, profiles,
+reading stats and time-left estimates, themes, read aloud, page tools for comics, seasonal decorations, a built-in demo
+library and a report you can copy when something breaks.
+
+Next, roughly in this order. These are ideas, not promises, and there are no dates:
+
+- [x] **First release: a downloadable IPA on GitHub Releases** (v1.0)
+- [x] Publish the source code
+- [x] Foldable layouts: tabletop and book
+- [x] EPUB tables, SVG, floated pictures, drop caps, generated text and vertical text
+- [x] Search, highlights, notes, bookmarks and footnotes in EPUB
+- [x] Read aloud in the background, with lock-screen controls
+- [x] Quiet notices for new chapters and finished downloads
+- [x] Volume covers and chapter names from MangaDex
+- [x] Tracking on AniList, off until you connect
+- [x] A demo library you can try without a server
+- [x] A first translation: Romanian
+- [ ] **More testing on real iPhones, on iOS 18 to 26, on real foldables and tablets, and against more Kavita versions**
+- [ ] A TestFlight build, and then the App Store
+- [ ] Home-screen widgets: continue reading and streak
+- [ ] Embedded fonts in EPUB (`@font-face`)
+- [ ] Menus and sheets kept off the fold on a foldable
+- [ ] Several servers shown together as one library
+- [ ] Other kinds of server in the same library (Komga is the next one I want to try)
+- [ ] Comic guided view: panel by panel zoom
+- [ ] Hand-set read marks for chapters inside one file
+- [ ] PDF trimming and touch-up, and thumbnails for the files in a volume
+- [ ] Vertical text that is finished: ruby, two-digit numbers standing upright, and tables
+- [ ] A proper accessibility pass with VoiceOver and the largest text sizes
+- [ ] Automatic backup to a folder you pick
+- [ ] More languages (see Translating)
+- [ ] Tracking on MyAnimeList
+
+If something here matters to you, say so in an issue. That is how I decide what comes first.
 
 ## Known issues
 
-- **Not tested on real hardware or a real server.** I built and tried it on simulators, against a mock Kavita and the demo
+- **It has not been tried on real hardware.** I built it and used it on simulators, against a mock Kavita and the demo
   library, on the newest iOS. It has not run on a physical iPhone, on iOS 18 to 26, or on a real foldable, and I have not
-  yet tried it against a live Kavita server. Expect rough edges, and please open an issue.
-- The EPUB reader is my own engine, not a browser. Most books look right, but an unusual book can lay out differently from
-  how a browser draws it. Text inside a table is not searched or read aloud, and tables inside vertical text fall back to
-  plain rows. Ruby (the small readings above Japanese words) is not drawn.
-- The release IPA is unsigned.
+  yet tried it against a live Kavita server. Expect rough edges, and please open an issue with your device and iOS
+  version.
+- **The foldable layouts are a guess about where the fold is.** The system reports how open the hinge is, not where the
+  fold lies, so Klover takes the fold to run through the middle of the long side of the screen: a window wider than it is
+  tall is a book, a taller one is a tabletop. The clips above were made with a hinge simulated on a simulator. The
+  app's own menus and sheets are not yet kept off the fold.
+- **The EPUB reader is my own engine, not a browser.** Most books look right, but an unusual book can lay out differently
+  from how a browser draws it. A book's own embedded fonts are not used yet. Text inside a table is not searched or read
+  aloud, tables inside vertical text fall back to plain rows, and ruby (the small readings above Japanese words) is not
+  drawn.
+- **Vertical text is experimental.** Pages turn from the right, but two-digit numbers lie on their side and the
+  punctuation is placed by rule, not by the font's own vertical forms.
+- **Screen reader support is a first pass.** The icon-only buttons have names, but the readers' pages, the stats and the
+  garden have not been checked with VoiceOver or at the largest text sizes.
+- **The IPA is unsigned,** so it has to be signed by whoever installs it, and a free Apple ID's apps expire after seven
+  days.
+- **On iOS 18 to 25 the Liquid Glass surfaces are the system's earlier materials,** so those screens look flatter than in
+  the pictures here, which were made on iOS 27.
+- **Background checks run when iOS decides.** New chapter notices can arrive late, or not at all, on a phone with Low
+  Power Mode on.
 
 ## AI assistance
 
-Most of the code was written by an AI coding assistant, [Claude Code](https://claude.com/claude-code), working from my
-direction. I decide what the app does, how it should look and what gets built, I run and review it, and I own what is
-published here. There may be mistakes that a person writing every line would not have made; if you find one, tell me.
+I want to be upfront about how this was made. Klover was built with the help of an AI coding assistant, [Claude Code](https://claude.com/claude-code),
+working in my project at my direction. It was **assisted, not fully generated**:
+
+- **The ideas and the taste are mine.** What the app does, what is in and out of scope, how it should look and move, and
+  what counts as done all come from me. A lot of the details exist because I used the app, found something that annoyed
+  me, and asked for it to be fixed.
+- **The assistant writes and checks code with me.** It reads the project, proposes and writes changes, builds them and
+  tries the app on a simulator. I review what comes out and send it back when it is wrong.
+- **The demo content is generated too.** The covers, comic pages and book text in the GIFs above are original, drawn and
+  written by code, so nothing in them belongs to anyone else.
+- **It can still be wrong.** AI-assisted code has bugs like any other, and the [known issues](#known-issues) are real.
+  If you find one, please tell me.
+
+If you are curious about the tool, or just want to know what you are installing, that is the whole story.
 
 ## Contributing
 
-Bug reports and ideas are welcome in the issue tracker. Say what device and iOS version you have, what you did, and what
-you expected. If you send code, keep it in the style of the file around it, with no third-party packages.
+Klover is a solo project, so replies can be slow.
+
+For a bug, open Settings, About and tap "Make a report", then paste the report into the issue and say what you were doing.
+[Open an issue](https://github.com/AnRomanianGuy/Klover-Kavita-IOS/issues) for bugs and ideas. Pull requests are welcome,
+and for anything bigger than a small fix please open an issue first. Keep new code in the style of the file around it, with
+no third-party packages, and make sure both builds in [Building](#building) still succeed without warnings.
+
+Translations are welcome: the steps are in [Translating](#translating) below.
 
 ## Translating
 
-The text is in `Klover/Localizable.xcstrings` (open it in Xcode's string catalog editor). To add a language, add it there
-and translate the entries; the Romanian file shows how.
+Klover is in English and Romanian, and you can add your language without writing any code. You can do a language a piece
+at a time: whatever is not translated yet is shown in English, so a half finished translation is still useful.
 
-## Credits
+| Language | Translated |
+|---|---|
+| English | 100% (the original) |
+| Romanian | 87% (574 of 662 texts) |
 
-[OpenDyslexic](https://opendyslexic.org/), a typeface made for readers with dyslexia, is included under the SIL Open Font
-License 1.1 (`Klover/Resources/Licenses`).
+1. Fork the repository and clone it. Open `Klover.xcodeproj` in Xcode.
+2. Open `Klover/Localizable.xcstrings`. Xcode shows it as a table of texts with a column for each language.
+3. Add your language with the **+** button at the bottom of the language list, then translate the texts in its column.
+   Leave placeholders like `%@`, `%lld` and `%1$lld` as they are, and give plurals one line for each form your language
+   has.
+4. Check it in the app: edit the scheme, and under *Options* set *App Language* to your language, then run.
+5. Open a pull request with the changed `Localizable.xcstrings`, and say who to credit.
+
+`Tools/untranslated.txt` lists the Romanian texts that are still in English.
 
 ## License
 
-Copyright © 2026 AnRomanianGuy. Licensed under the [Apache License 2.0](LICENSE), like the Android app.
+[Apache License 2.0](LICENSE).
+
+<sub>Made by <a href="https://github.com/AnRomanianGuy">AnRomanianGuy</a>, with AI assistance. Klover is not affiliated with, endorsed by or supported by the Kavita project, MangaDex or AniList. The names are used only to say what the app works with.</sub>
+
+<!--
+GIFs in docs/media/ were recorded on the iOS simulator with demo content whose art and text are all generated for this
+purpose, so they can be published freely:
+  hero.gif          library -> open a series -> comic page turns
+  reader-epub.gif   EPUB reader: page turns, a figure, the time-left and streak pills
+  engine.gif        the style-test book: lists, a table, drop caps, SVG, vertical text
+  tabbar.gif        the tab bar getting smaller as the library scrolls
+  fold-book.gif     held open like a book: two pages turning with a curl (hinge simulated, on an iPad simulator)
+  themes.gif        accent colours and light / dark switching live
+Stills: series.jpg, vertical.jpg (and library.jpg, home.jpg, comic.jpg, book.jpg for reference)
+-->
