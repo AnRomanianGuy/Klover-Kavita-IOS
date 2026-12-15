@@ -1,0 +1,6342 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@\n%@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ – %2$@"
+          }
+        }
+      }
+    },
+    "%@ finished downloading." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ s-a terminat de descărcat."
+          }
+        }
+      }
+    },
+    "%@ in reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citirea în %@"
+          }
+        }
+      }
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ – %2$@"
+          }
+        }
+      }
+    },
+    "%@ · Page %lld" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · Pagina %2$lld"
+          }
+        }
+      }
+    },
+    "%lld" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld★ +"
+          }
+        }
+      }
+    },
+    "%lld / %lld" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld – %2$lld"
+          }
+        }
+      }
+    },
+    "%lld / %lld pages" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %#@pages@"
+          },
+          "substitutions" : {
+            "pages" : {
+              "argNum" : 2,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "few" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg pagini"
+                    }
+                  },
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg pagină"
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg de pagini"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld chapters" : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld capitole"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld capitol"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld de capitole"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld chapters finished" : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld capitole terminate"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld capitol terminat"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld de capitole terminate"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld clovers" : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld trifoiuri"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld trifoi"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld de trifoiuri"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld day streak" : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "serie de %lld zile"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "serie de %lld zi"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "serie de %lld de zile"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld days" : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld zile"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld zi"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld de zile"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld days · %lld:%@ to keep" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld zile · %2$lld:%3$@ de păstrat"
+          }
+        }
+      }
+    },
+    "%lld four-leaf · %lld five-leaf" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld cu patru foi · %2$lld cu cinci foi"
+          }
+        }
+      }
+    },
+    "%lld h %lld min" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "~%1$lld h %2$lld min"
+          }
+        }
+      }
+    },
+    "%lld h %lld min left" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Au rămas %1$lld h %2$lld min"
+          }
+        }
+      }
+    },
+    "%lld min" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld min"
+          }
+        }
+      }
+    },
+    "%lld min left" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Au rămas %lld min"
+          }
+        }
+      }
+    },
+    "%lld min read · %@ · %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld min citite · %2$@ · %3$@"
+          }
+        }
+      }
+    },
+    "%lld min to go of %lld." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mai sunt %1$lld min din %2$lld."
+          }
+        }
+      }
+    },
+    "%lld minutes" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld minute"
+          }
+        }
+      }
+    },
+    "%lld new chapters" : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld capitole noi"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld capitol nou"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld de capitole noi"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld of %lld" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld din %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld chapters read · %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld din %2$lld capitole citite · %3$@"
+          }
+        }
+      }
+    },
+    "%lld of %lld pages" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld din %2$lld pagini"
+          }
+        }
+      }
+    },
+    "%lld pages" : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld pagini"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld pagină"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld de pagini"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld reading days" : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld zile de lectură"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld zi de lectură"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld de zile de lectură"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld series" : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld serii"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld serie"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld de serii"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld with 3 leaves" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld cu 3 foi"
+          }
+        }
+      }
+    },
+    "%lld with 4 leaves" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld cu 4 foi"
+          }
+        }
+      }
+    },
+    "%lld with 5 leaves" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld cu 5 foi"
+          }
+        }
+      }
+    },
+    "%lld × %lld px" : {
+      "comment" : "The width and height of the device's screen, in pixels.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld × %2$lld px"
+          }
+        }
+      }
+    },
+    "%lld%%" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        }
+      }
+    },
+    "%lld+ Stars" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld+ stele"
+          }
+        }
+      }
+    },
+    "%lld-leaf clover" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trifoi cu %lld foi"
+          }
+        }
+      }
+    },
+    "%lld. %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld – %2$@"
+          }
+        }
+      }
+    },
+    "%lld/%lld" : {
+      "comment" : "A label displaying the page number and total number of pages.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "%lld:%@ left" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Au rămas %1$lld:%2$@"
+          }
+        }
+      }
+    },
+    "%lld:%@ to a streak" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld:%2$@ până la o serie"
+          }
+        }
+      }
+    },
+    "%lld–%lld min left" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Au rămas %1$lld–%2$lld min"
+          }
+        }
+      }
+    },
+    "1" : {},
+    "1 / %lld page" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 / %lld pagini"
+          }
+        }
+      }
+    },
+    "1 chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 capitol"
+          }
+        }
+      }
+    },
+    "1 chapter finished" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 capitol terminat"
+          }
+        }
+      }
+    },
+    "1 clover" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 trifoi"
+          }
+        }
+      }
+    },
+    "1 day" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 zi"
+          }
+        }
+      }
+    },
+    "1 day streak" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serie de 1 zi"
+          }
+        }
+      }
+    },
+    "1 new chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 capitol nou"
+          }
+        }
+      }
+    },
+    "1 page" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 pagină"
+          }
+        }
+      }
+    },
+    "1 reading day" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 zi de citit"
+          }
+        }
+      }
+    },
+    "1 series" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 serie"
+          }
+        }
+      }
+    },
+    "10 hours of reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10 ore de citit"
+          }
+        }
+      }
+    },
+    "2 hours in one day" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2 ore într-o singură zi"
+          }
+        }
+      }
+    },
+    "3 days in a row" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 zile la rând"
+          }
+        }
+      }
+    },
+    "30 days in a row" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 de zile la rând"
+          }
+        }
+      }
+    },
+    "5 more minutes" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Încă 5 minute"
+          }
+        }
+      }
+    },
+    "7 days in a row" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 zile la rând"
+          }
+        }
+      }
+    },
+    "< 1 min" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "< 1 min"
+          }
+        }
+      }
+    },
+    "A 4-leaf clover is certain next chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un trifoi cu 4 foi e sigur la capitolul următor"
+          }
+        }
+      }
+    },
+    "A 4-leaf clover is certain within %lld chapters" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un trifoi cu 4 foi e sigur în cel mult %lld capitole"
+          }
+        }
+      }
+    },
+    "A Kavita client for iPhone and iPad." : {
+      "comment" : "The name of the app.",
+      "isCommentAutoGenerated" : true
+    },
+    "A badge on downloaded series and volumes" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O insignă pe seriile și volumele descărcate"
+          }
+        }
+      }
+    },
+    "A card to keep or share" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un card de păstrat sau de distribuit"
+          }
+        }
+      }
+    },
+    "A clover for each finished chapter, with badges and a weekly goal." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un trifoi pentru fiecare capitol terminat, cu insigne și un obiectiv săptămânal."
+          }
+        }
+      }
+    },
+    "A look of its own for this series" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un aspect propriu pentru această serie"
+          }
+        }
+      }
+    },
+    "A new chapter was added" : {
+      "comment" : "Text that appears in a notification when a new chapter is added to a series.",
+      "isCommentAutoGenerated" : true
+    },
+    "A quiet line at the bottom of the reader. Each kind of reader has its own." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un rând discret în josul cititorului. Fiecare tip de cititor are una proprie."
+          }
+        }
+      }
+    },
+    "A quiet notice when a series has finished downloading and Klover is not open." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O notificare silențioasă când o serie a terminat de descărcat și Klover nu este deschis."
+          }
+        }
+      }
+    },
+    "A quiet notice when a series on Want to read gets a new chapter. Checked a few times a day, with no sound." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O notificare silențioasă când o serie din „De citit” primește un capitol nou. Verificat de câteva ori pe zi, fără sunet."
+          }
+        }
+      }
+    },
+    "A series has a new chapter" : {
+      "comment" : "Text that appears in the notification when a series has a new chapter.",
+      "isCommentAutoGenerated" : true
+    },
+    "A thin bar under each cover you have started" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O bară subțire sub fiecare copertă începută"
+          }
+        }
+      }
+    },
+    "A zoomed page stays zoomed in the same place on the next one. Not used in guided view." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O pagină mărită rămâne mărită în același loc pe următoarea. Nu se folosește în vizualizarea ghidată."
+          }
+        }
+      }
+    },
+    "API Key" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cheie API"
+          }
+        }
+      }
+    },
+    "AVFoundation and Natural Language" : {
+      "comment" : "A library used to read aloud.",
+      "isCommentAutoGenerated" : true
+    },
+    "About" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despre"
+          }
+        }
+      }
+    },
+    "About Klover" : {},
+    "Accent colour" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Culoare de accent"
+          }
+        }
+      }
+    },
+    "Accent hue" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuanța accentului"
+          }
+        }
+      }
+    },
+    "Account" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cont"
+          }
+        }
+      }
+    },
+    "Accuracy" : {
+      "comment" : "A label and its value for the accuracy of the time-left estimates.",
+      "isCommentAutoGenerated" : true
+    },
+    "Add Bookmark" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adaugă un semn de carte"
+          }
+        }
+      }
+    },
+    "Add Profile" : {
+      "comment" : "A button that adds a new profile.",
+      "isCommentAutoGenerated" : true
+    },
+    "Add a note?" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adaugă o notiță"
+          }
+        }
+      }
+    },
+    "Add to Want to Read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adaugă în De citit"
+          }
+        }
+      }
+    },
+    "Address" : {},
+    "All" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toate"
+          }
+        }
+      }
+    },
+    "All time" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dintotdeauna"
+          }
+        }
+      }
+    },
+    "Allow them for Klover in Settings." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permite-le pentru Klover în Setări."
+          }
+        }
+      }
+    },
+    "Also Matches" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se potrivește și cu"
+          }
+        }
+      }
+    },
+    "AniList" : {},
+    "AniList asked you to sign in again." : {
+      "comment" : "Error message when AniList is unreachable.",
+      "isCommentAutoGenerated" : true
+    },
+    "AniList can't be reached." : {
+      "comment" : "The series you are tracking.",
+      "isCommentAutoGenerated" : true
+    },
+    "Any" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oricare"
+          }
+        }
+      }
+    },
+    "Appearance and reader options return to their defaults. Sign-in and Incognito stay as they are." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opțiunile de aspect și de cititor revin la valorile implicite. Conectarea și modul Incognito rămân cum sunt."
+          }
+        }
+      }
+    },
+    "Apple" : {
+      "comment" : "The name of the company that created the Apple logo.",
+      "isCommentAutoGenerated" : true
+    },
+    "Apple · PDF pages" : {
+      "comment" : "The name of the company that created the PDF pages.",
+      "isCommentAutoGenerated" : true
+    },
+    "Apple · read aloud" : {
+      "comment" : "The name of the company that created the software.",
+      "isCommentAutoGenerated" : true
+    },
+    "Apple · the EPUB pages" : {
+      "comment" : "The name of the company that created the EPUB pages.",
+      "isCommentAutoGenerated" : true
+    },
+    "Artist" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artist"
+          }
+        }
+      }
+    },
+    "Auto contrast" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contrast automat"
+          }
+        }
+      }
+    },
+    "Auto contrast for new series" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contrast automat pentru serile noi"
+          }
+        }
+      }
+    },
+    "Auto-scroll" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scroll automat"
+          }
+        }
+      }
+    },
+    "Average on a reading day" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medie într-o zi de citit"
+          }
+        }
+      }
+    },
+    "Background" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fundal"
+          }
+        }
+      }
+    },
+    "Backup" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie de siguranță"
+          }
+        }
+      }
+    },
+    "Badge earned" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insignă deblocată"
+          }
+        }
+      }
+    },
+    "Badges" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insigne"
+          }
+        }
+      }
+    },
+    "Battery" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baterie"
+          }
+        }
+      }
+    },
+    "Behavior" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comportament"
+          }
+        }
+      }
+    },
+    "Best day: %lld min" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cea mai bună zi: %lld min"
+          }
+        }
+      }
+    },
+    "Best streak" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cea mai bună serie"
+          }
+        }
+      }
+    },
+    "Book" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carte"
+          }
+        }
+      }
+    },
+    "Bookmarks" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semne de carte"
+          }
+        }
+      }
+    },
+    "Books" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cărți"
+          }
+        }
+      }
+    },
+    "Bookworm" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șoarecele cărților"
+          }
+        }
+      }
+    },
+    "Bottom margin" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Margine jos"
+          }
+        }
+      }
+    },
+    "Bouncy" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elastică"
+          }
+        }
+      }
+    },
+    "Brightness" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luminozitate"
+          }
+        }
+      }
+    },
+    "Built with" : {},
+    "Busiest month: %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luna cu cel mai mult citit: %@"
+          }
+        }
+      }
+    },
+    "By %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De %@"
+          }
+        }
+      }
+    },
+    "Calm" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calmă"
+          }
+        }
+      }
+    },
+    "Can't reach the server." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nu se poate ajunge la server"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anulează"
+          }
+        }
+      }
+    },
+    "Cancel download" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anulează descărcarea"
+          }
+        }
+      }
+    },
+    "Cancelled" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anulată"
+          }
+        }
+      }
+    },
+    "Can’t Load" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nu se poate încărca"
+          }
+        }
+      }
+    },
+    "Century" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Centenar"
+          }
+        }
+      }
+    },
+    "Change the link" : {
+      "comment" : "A button that lets the user change the AniList link for a tracked series.",
+      "isCommentAutoGenerated" : true
+    },
+    "Chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capitol"
+          }
+        }
+      }
+    },
+    "Chapter %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capitolul %@"
+          }
+        }
+      }
+    },
+    "Chapter %@ was added" : {
+      "comment" : "Text displayed in a notification when a new chapter is added to a series. The argument is the chapter number.",
+      "isCommentAutoGenerated" : true
+    },
+    "Chapter finished" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capitol terminat"
+          }
+        }
+      }
+    },
+    "Chapters" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capitole"
+          }
+        }
+      }
+    },
+    "Chapters ahead" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capitole în avans"
+          }
+        }
+      }
+    },
+    "Chapters finished" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "capitole terminate"
+          }
+        }
+      }
+    },
+    "Chapters you finish show up here, a day at a time, so you can find them again." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capitolele terminate apar aici, câte o zi, pentru a le găsi din nou."
+          }
+        }
+      }
+    },
+    "Chapters: %lld%@" : {
+      "comment" : "A stepper that lets the user change the number of chapters or volumes they've read.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Chapters: %1$lld%2$@"
+          }
+        }
+      }
+    },
+    "Choose File…" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alege fișierul"
+          }
+        }
+      }
+    },
+    "Choose a Photo" : {
+      "comment" : "A button that allows the user to choose a photo.",
+      "isCommentAutoGenerated" : true
+    },
+    "Christmas" : {
+      "comment" : "Name of the current season.",
+      "isCommentAutoGenerated" : true
+    },
+    "Christmas and New Year" : {
+      "comment" : "Name of the seasonal event that lasts from Christmas to New Year's Day.",
+      "isCommentAutoGenerated" : true
+    },
+    "Clean up what you have read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge ce ai citit"
+          }
+        }
+      }
+    },
+    "Clear All" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge tot"
+          }
+        }
+      }
+    },
+    "Clear history" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Curăță istoricul"
+          }
+        }
+      }
+    },
+    "Clear image cache" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Golește memoria de imagini"
+          }
+        }
+      }
+    },
+    "Clear search" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge căutarea"
+          }
+        }
+      }
+    },
+    "Clear the history?" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vrei să cureți istoricul?"
+          }
+        }
+      }
+    },
+    "Clock" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ceas"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Închide"
+          }
+        }
+      }
+    },
+    "Clovers grow for chapters you read, not ones you flick through to the end." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trifoii cresc din capitolele pe care le citești, nu din cele pe care le răsfoiești până la final."
+          }
+        }
+      }
+    },
+    "Colour" : {
+      "comment" : "A section in the profile editor for selecting a profile's colour.",
+      "isCommentAutoGenerated" : true
+    },
+    "Comic / Manga" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benzi desenate / Manga"
+          }
+        }
+      }
+    },
+    "Comics" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benzi desenate"
+          }
+        }
+      }
+    },
+    "Comics and manga" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benzi desenate și manga"
+          }
+        }
+      }
+    },
+    "Completed" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finalizată"
+          }
+        }
+      }
+    },
+    "Connect AniList" : {},
+    "Connect your AniList account in Settings, Account, to track what you read." : {
+      "comment" : "A description of how to link a user's AniList account to track their media.",
+      "isCommentAutoGenerated" : true
+    },
+    "Connecting…" : {},
+    "Connections to a server over plain http are not encrypted. Use https when the server is reachable from outside your home." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conexiunile către un server prin http simplu nu sunt criptate. Folosește https când serverul este accesibil din afara casei."
+          }
+        }
+      }
+    },
+    "Contents" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conținut"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuă"
+          }
+        }
+      }
+    },
+    "Continue Reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuă să citești"
+          }
+        }
+      }
+    },
+    "Continue reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuă să citești"
+          }
+        }
+      }
+    },
+    "Continue with the next section" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuă cu secțiunea următoare"
+          }
+        }
+      }
+    },
+    "Continue: %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuă: %@"
+          }
+        }
+      }
+    },
+    "Contrast" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contrast"
+          }
+        }
+      }
+    },
+    "Copied" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiat"
+          }
+        }
+      }
+    },
+    "Copy" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiază"
+          }
+        }
+      }
+    },
+    "Core Text" : {
+      "comment" : "A library used to display the pages of an EPUB.",
+      "isCommentAutoGenerated" : true
+    },
+    "Corners" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Colțuri"
+          }
+        }
+      }
+    },
+    "Could not be asked" : {
+      "comment" : "A placeholder for when the kavita version is not available.",
+      "isCommentAutoGenerated" : true
+    },
+    "Couldn't Open This" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nu s-a putut deschide"
+          }
+        }
+      }
+    },
+    "Couldn't reach the server. Check the address and your connection." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nu s-a putut contacta serverul. Verifică adresa și conexiunea."
+          }
+        }
+      }
+    },
+    "Cover flight" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zborul copertei"
+          }
+        }
+      }
+    },
+    "Cover on its own" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coperta singură"
+          }
+        }
+      }
+    },
+    "Cover size" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mărimea copertelor"
+          }
+        }
+      }
+    },
+    "Crops each page's empty margin so the art is bigger." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taie marginile goale de pe fiecare pagină ca să fie desenul mai mare."
+          }
+        }
+      }
+    },
+    "Current streak" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seria curentă"
+          }
+        }
+      }
+    },
+    "Custom" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personalizat"
+          }
+        }
+      }
+    },
+    "Data" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date"
+          }
+        }
+      }
+    },
+    "Data saver" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilizarea redusă a datelor"
+          }
+        }
+      }
+    },
+    "Day" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zi"
+          }
+        }
+      }
+    },
+    "Days you read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zile în care ai citit"
+          }
+        }
+      }
+    },
+    "Decorations and a special profile border around holidays. Your colours never change." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Decorațiuni și un chenar special de profil în preajma sărbătorilor. Culorile tale nu se schimbă niciodată."
+          }
+        }
+      }
+    },
+    "Default" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Implicit"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge"
+          }
+        }
+      }
+    },
+    "Delete after reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge după citire"
+          }
+        }
+      }
+    },
+    "Delete all downloads" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge toate descărcările"
+          }
+        }
+      }
+    },
+    "Delete all downloads?" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge toate descărcările"
+          }
+        }
+      }
+    },
+    "Delete download" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge descărcarea"
+          }
+        }
+      }
+    },
+    "Details under covers" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detalii sub coperte"
+          }
+        }
+      }
+    },
+    "Detect direction and style" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Detectează direcția și stilul de citire"
+          }
+        }
+      }
+    },
+    "Device" : {
+      "comment" : "A label for the device's name.",
+      "isCommentAutoGenerated" : true
+    },
+    "Direction" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direcție"
+          }
+        }
+      }
+    },
+    "Disconnect" : {},
+    "Done" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gata"
+          }
+        }
+      }
+    },
+    "Done! You read your %lld minutes this week." : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Gata! Ai citit %lld minute săptămâna aceasta."
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Gata! Ai citit %lld minut săptămâna aceasta."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Gata! Ai citit %lld de minute săptămâna aceasta."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Done! You read your 1 minute this week." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gata! Ți-ai citit minutul din această săptămână."
+          }
+        }
+      }
+    },
+    "Double-tap zoom" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom la dublu tap"
+          }
+        }
+      }
+    },
+    "Download" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descarcă"
+          }
+        }
+      }
+    },
+    "Download All" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descarcă tot"
+          }
+        }
+      }
+    },
+    "Download Unread" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descarcă necititele"
+          }
+        }
+      }
+    },
+    "Download markers on covers" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marcaje de descărcare pe coperte"
+          }
+        }
+      }
+    },
+    "Downloaded" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descărcat"
+          }
+        }
+      }
+    },
+    "Downloading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se descarcă"
+          }
+        }
+      }
+    },
+    "Downloading %lld chapters" : {
+      "localizations" : {
+        "ro" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Se descarcă %lld capitole"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Se descarcă %lld capitol"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Se descarcă %lld de capitole"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Downloading (%lld)" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se descarcă (%lld)"
+          }
+        }
+      }
+    },
+    "Downloading 1 chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se descarcă 1 capitol"
+          }
+        }
+      }
+    },
+    "Downloads" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descărcări"
+          }
+        }
+      }
+    },
+    "Downloads at once" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descărcări simultane"
+          }
+        }
+      }
+    },
+    "Downloads the next chapters while you read, on Wi-Fi only." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descarcă următoarele capitole în timp ce citești, doar prin Wi-Fi."
+          }
+        }
+      }
+    },
+    "Draws what was found and in what order, to check a page." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desenează ce s-a găsit și în ce ordine, ca să verifici o pagină."
+          }
+        }
+      }
+    },
+    "Dropped" : {
+      "comment" : "Status of a track entry when the user has dropped the track.",
+      "isCommentAutoGenerated" : true
+    },
+    "Each profile keeps its own history, stats, downloads and settings on this device." : {
+      "comment" : "A description of the data that is not stored in the cloud.",
+      "isCommentAutoGenerated" : true
+    },
+    "Early bird" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Matinal"
+          }
+        }
+      }
+    },
+    "Earned" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câștigat"
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "comment" : "The button that opens a profile's editor.",
+      "isCommentAutoGenerated" : true
+    },
+    "Edit Profile" : {
+      "comment" : "A title for the profile editor.",
+      "isCommentAutoGenerated" : true
+    },
+    "End of the chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sfârșitul capitolului"
+          }
+        }
+      }
+    },
+    "Ended" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Încheiată"
+          }
+        }
+      }
+    },
+    "English in vertical text" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engleza în text vertical"
+          }
+        }
+      }
+    },
+    "Everything downloaded to this device is removed. Your reading progress stays on the server." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tot ce ai descărcat pe dispozitivul acesta este șters. Progresul tău de citire rămâne pe server."
+          }
+        }
+      }
+    },
+    "Experimental" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Experimental"
+          }
+        }
+      }
+    },
+    "Export" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportă"
+          }
+        }
+      }
+    },
+    "Failed - %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eșuat - %@"
+          }
+        }
+      }
+    },
+    "Fast" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapid"
+          }
+        }
+      }
+    },
+    "Feel" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senzație"
+          }
+        }
+      }
+    },
+    "Filters" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filtre"
+          }
+        }
+      }
+    },
+    "Filters (%lld)" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filtre · %lld"
+          }
+        }
+      }
+    },
+    "Finds chapter names on MangaDex. Only the series title and volume number are sent." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Găsește numele capitolelor pe MangaDex. Se trimit doar titlul seriei și numărul volumului."
+          }
+        }
+      }
+    },
+    "Finish 10 chapters" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Termină 10 capitole"
+          }
+        }
+      }
+    },
+    "Finish 100 chapters" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Termină 100 de capitole"
+          }
+        }
+      }
+    },
+    "Finish 50 chapters" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Termină 50 de capitole"
+          }
+        }
+      }
+    },
+    "Finish a chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Termină un capitol"
+          }
+        }
+      }
+    },
+    "Finish a chapter after midnight" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Termină un capitol după miezul nopții"
+          }
+        }
+      }
+    },
+    "Finish a chapter and the first clover grows." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Termină un capitol și crește primul trifoi."
+          }
+        }
+      }
+    },
+    "Finish a chapter at dawn" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Termină un capitol în zori"
+          }
+        }
+      }
+    },
+    "Finish a few chapters and Klover will show how close its estimates are for you. It learns from every one." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mai citește câteva capitole și Klover îți arată cât de aproape de realitate sunt estimările. Învață din fiecare capitol."
+          }
+        }
+      }
+    },
+    "Finished downloads" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descărcări finalizate"
+          }
+        }
+      }
+    },
+    "Finishing a chapter moves the series forward on your AniList list. Nothing is sent in incognito." : {},
+    "First chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Primul capitol"
+          }
+        }
+      }
+    },
+    "Flags" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marcaje"
+          }
+        }
+      }
+    },
+    "Foldable" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pliabil"
+          }
+        }
+      }
+    },
+    "Follow along" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Urmărește citirea"
+          }
+        }
+      }
+    },
+    "Follow the book" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "După carte"
+          }
+        }
+      }
+    },
+    "Follow the book's margins, indents, colours and tables. Off: plain text." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Respectă marginile, indentările, culorile și tabelele cărții. Oprit: text simplu."
+          }
+        }
+      }
+    },
+    "Font" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Font"
+          }
+        }
+      }
+    },
+    "Garden" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grădină"
+          }
+        }
+      }
+    },
+    "Garden, badges and weekly goal" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grădină, insigne și obiectiv săptămânal"
+          }
+        }
+      }
+    },
+    "Gathering the details…" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se adună detaliile…"
+          }
+        }
+      }
+    },
+    "Gathers what helps to find a bug: versions, your phone, your settings and the last failed requests. It is made on this phone when you ask, and the app never sends it." : {},
+    "Genre" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gen"
+          }
+        }
+      }
+    },
+    "Goal reached" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obiectiv atins"
+          }
+        }
+      }
+    },
+    "Good night" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noapte bună"
+          }
+        }
+      }
+    },
+    "Grid spacing" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spațiere în grilă"
+          }
+        }
+      }
+    },
+    "Guided view" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vizualizare ghidată"
+          }
+        }
+      }
+    },
+    "Halloween" : {
+      "comment" : "Name of the Halloween event.",
+      "isCommentAutoGenerated" : true
+    },
+    "Haptic feedback" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibrații la atingere"
+          }
+        }
+      }
+    },
+    "Hide the status bar" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ascunde bara de stare"
+          }
+        }
+      }
+    },
+    "Highlight" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evidențiază"
+          }
+        }
+      }
+    },
+    "History" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Istoric"
+          }
+        }
+      }
+    },
+    "Hold a cover to lift it and see quick actions" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ține apăsat pe o copertă ca să o ridici și să vezi acțiuni rapide"
+          }
+        }
+      }
+    },
+    "Hold a volume or chapter and choose Download, or use the menu on a series page. Downloaded books open without a connection." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ține apăsat pe un volum sau capitol și alege Descarcă, ori folosește meniul de pe pagina seriei. Cărțile descărcate se deschid și fără conexiune."
+          }
+        }
+      }
+    },
+    "Hold to peek" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ține apăsat pentru previzualizare"
+          }
+        }
+      }
+    },
+    "Home" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acasă"
+          }
+        }
+      }
+    },
+    "How close the time-left estimate has been to how long chapters really took, from the ones you finished. It keeps learning as you read." : {
+      "comment" : "A description of the accuracy of the time-left estimates.",
+      "isCommentAutoGenerated" : true
+    },
+    "How much smaller the tab bar gets while you scroll down. Off keeps it as it is." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cât de mică devine bara de file când derulezi în jos. Oprit o lasă cum este."
+          }
+        }
+      }
+    },
+    "Hyphenate" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despărțire în silabe"
+          }
+        }
+      }
+    },
+    "If you connect AniList, Klover sends your reading progress to AniList using the account you sign in with there. It is off until you connect it." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dacă conectezi AniList, Klover trimite progresul la citit către AniList, cu contul cu care te autentifici acolo. Este oprit până îl conectezi."
+          }
+        }
+      }
+    },
+    "If you turn on real volume covers or chapter names, Klover asks MangaDex for them. It sends only the title of the series (and the volume number, for chapter names), never your name, your library or anything about you, and keeps what it is told on this device. They are off while data saver is on." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dacă pornești copertele reale ale volumelor sau numele capitolelor, Klover le cere de la MangaDex. Trimite doar titlul seriei (și numărul volumului, pentru numele capitolelor), niciodată numele tău, biblioteca ta sau altceva despre tine, și păstrează pe acest dispozitiv ce primește. Sunt oprite cât timp economia de date este pornită."
+          }
+        }
+      }
+    },
+    "Image" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imagine"
+          }
+        }
+      }
+    },
+    "Image cache" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cache-ul imaginilor"
+          }
+        }
+      }
+    },
+    "Import" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importă"
+          }
+        }
+      }
+    },
+    "Import a backup?" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imporți o copie de siguranță?"
+          }
+        }
+      }
+    },
+    "In progress" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În curs"
+          }
+        }
+      }
+    },
+    "In this file" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În acest fișier"
+          }
+        }
+      }
+    },
+    "Include the server address" : {
+      "comment" : "A toggle that lets the user decide whether to include the server address in the diagnostic report.",
+      "isCommentAutoGenerated" : true
+    },
+    "Incognito is on: reading leaves no trace." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incognito e pornit: citirea nu lasă nicio urmă."
+          }
+        }
+      }
+    },
+    "Incognito reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citire incognito"
+          }
+        }
+      }
+    },
+    "Indent paragraphs" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aliniat la începutul paragrafelor"
+          }
+        }
+      }
+    },
+    "Info bar" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bara de informații"
+          }
+        }
+      }
+    },
+    "Invert tap zones" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inversează zonele de atingere"
+          }
+        }
+      }
+    },
+    "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Era cea mai bună dintre vremuri, era cea mai rea dintre vremuri, era epoca înțelepciunii, era epoca nesăbuinței."
+          }
+        }
+      }
+    },
+    "Its history, stats and downloads on this device are removed too." : {
+      "comment" : "The text that appears in the alert when a user tries to remove a profile.",
+      "isCommentAutoGenerated" : true
+    },
+    "Its login ended. Add it again." : {
+      "comment" : "A message displayed when a profile's login fails.",
+      "isCommentAutoGenerated" : true
+    },
+    "Justify text" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text justificat"
+          }
+        }
+      }
+    },
+    "Kavita version" : {
+      "comment" : "A label for the version of the Kavita server.",
+      "isCommentAutoGenerated" : true
+    },
+    "Kavita website" : {
+      "comment" : "A link to the Kavita website.",
+      "isCommentAutoGenerated" : true
+    },
+    "Keep marks while the server is away" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Păstrează marcajele cât timp serverul este indisponibil"
+          }
+        }
+      }
+    },
+    "Keep screen on" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ține ecranul pornit"
+          }
+        }
+      }
+    },
+    "Keep zoom between pages" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Păstrează zoomul între pagini"
+          }
+        }
+      }
+    },
+    "Keeps read marks made while the server is unreachable and sends them later." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Păstrează marcajele de citire efectuate în timp ce serverul este inaccesibil și le trimite ulterior."
+          }
+        }
+      }
+    },
+    "Klover" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klover"
+          }
+        }
+      }
+    },
+    "Klover finds a series on AniList when exactly one entry has its title." : {},
+    "Klover is an unofficial app. It isn’t affiliated with Kavita, and you need a Kavita server to use it." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klover este o aplicație neoficială. Nu este afiliată cu Kavita și ai nevoie de un server Kavita ca să o folosești."
+          }
+        }
+      }
+    },
+    "Klover is an unofficial client and is not affiliated with Kavita. Made for people who like their books on a screen they can fold." : {
+      "comment" : "A description of Klover.",
+      "isCommentAutoGenerated" : true
+    },
+    "Klover only talks to your Kavita server, and to MangaDex and AniList if you turn those features on. Nothing is sent anywhere else, and the app collects nothing about you." : {
+      "comment" : "A description of the privacy policy of Klover.",
+      "isCommentAutoGenerated" : true
+    },
+    "Klover talks to the Kavita server you sign in to, to load your library and save your progress. That is the only place it sends anything, unless you connect AniList or turn on the MangaDex lookups." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klover comunică cu serverul Kavita în care te-ai conectat, ca să încarce biblioteca și să salveze progresul. Acesta este singurul loc unde trimite ceva, cu excepția cazului în care conectezi AniList sau pornești căutările pe MangaDex."
+          }
+        }
+      }
+    },
+    "Klover talks to the Kavita server you sign in to, to load your library and save your progress. That is the only place it sends anything, unless you connect AniList." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klover comunică cu serverul Kavita la care te autentifici, pentru a încărca biblioteca și a salva progresul. Aceasta este singura destinație, în afară de AniList, dacă îl conectezi."
+          }
+        }
+      }
+    },
+    "Klover was built with an AI coding assistant, Claude Code. The author decides what the app does, tests it and reviews every change." : {
+      "comment" : "A description of the app's development process.",
+      "isCommentAutoGenerated" : true
+    },
+    "Last 30 days" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ultimele 30 de zile"
+          }
+        }
+      }
+    },
+    "Lay text out in columns running from the right, as in Japanese books. Off, only for books that ask for it, or all text." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Așază textul în coloane care curg de la dreapta, ca în cărțile japoneze. Oprit, doar pentru cărțile care o cer, sau tot textul."
+          }
+        }
+      }
+    },
+    "Layout" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aranjare"
+          }
+        }
+      }
+    },
+    "Left to Right" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De la stânga la dreapta"
+          }
+        }
+      }
+    },
+    "Less" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mai puțin"
+          }
+        }
+      }
+    },
+    "Less than a minute left" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mai puțin de un minut rămas"
+          }
+        }
+      }
+    },
+    "Letter spacing" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spațiere între litere"
+          }
+        }
+      }
+    },
+    "Library" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bibliotecă"
+          }
+        }
+      }
+    },
+    "Light novels" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Romane ușoare"
+          }
+        }
+      }
+    },
+    "Line spacing" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spațiere între rânduri"
+          }
+        }
+      }
+    },
+    "Link series by title" : {},
+    "Links" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Linkuri"
+          }
+        }
+      }
+    },
+    "Listen" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ascultă"
+          }
+        }
+      }
+    },
+    "Load Cover" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Încarcă coperta"
+          }
+        }
+      }
+    },
+    "Long day" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zi lungă"
+          }
+        }
+      }
+    },
+    "Longest day: %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cea mai lungă zi: %@"
+          }
+        }
+      }
+    },
+    "Look" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Înfățișare"
+          }
+        }
+      }
+    },
+    "Look Up" : {
+      "comment" : "Text for a menu item that looks up a word in a dictionary.",
+      "isCommentAutoGenerated" : true
+    },
+    "Look up" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caută"
+          }
+        }
+      }
+    },
+    "Look up chapters online" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caută capitole online"
+          }
+        }
+      }
+    },
+    "Made with Klover" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Făcut cu Klover"
+          }
+        }
+      }
+    },
+    "Made-up covers for manga pages" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coperte false pentru paginile manga"
+          }
+        }
+      }
+    },
+    "Made-up covers for text pages" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coperte false pentru paginile cu text"
+          }
+        }
+      }
+    },
+    "Make a report" : {},
+    "Manga" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manga"
+          }
+        }
+      }
+    },
+    "Mark Series as Read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marchează seria ca citită"
+          }
+        }
+      }
+    },
+    "Mark Series as Unread" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marchează seria ca necitită"
+          }
+        }
+      }
+    },
+    "Mark as Read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marchează ca citit"
+          }
+        }
+      }
+    },
+    "Mark as Unread" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marchează ca necitit"
+          }
+        }
+      }
+    },
+    "Medium" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mediu"
+          }
+        }
+      }
+    },
+    "Minimum Rating" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nota minimă"
+          }
+        }
+      }
+    },
+    "Minutes" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minute"
+          }
+        }
+      }
+    },
+    "Minutes read each day this week" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minute citite în fiecare zi din această săptămână"
+          }
+        }
+      }
+    },
+    "Mono" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mono"
+          }
+        }
+      }
+    },
+    "More" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mai multe"
+          }
+        }
+      }
+    },
+    "Most clovers have three leaves. Four- and five-leaf ones turn up by chance, and are certain after %lld and %lld chapters without one. Tap a clover to see what it grew from." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Majoritatea trifoiurilor au trei frunze. Cele cu patru sau cinci frunze apar întâmplător și sunt garantate după %1$lld, respectiv %2$lld capitole fără unul. Atinge un trifoi ca să vezi din ce a crescut."
+          }
+        }
+      }
+    },
+    "Most read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cel mai citit"
+          }
+        }
+      }
+    },
+    "Most read: %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cel mai citit: %@"
+          }
+        }
+      }
+    },
+    "Motion" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mișcare"
+          }
+        }
+      }
+    },
+    "My %@ in reading, made with Klover" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citirea mea în %@, făcută cu Klover"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nume"
+          }
+        }
+      }
+    },
+    "New chapters" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capitole noi"
+          }
+        }
+      }
+    },
+    "Next" : {
+      "comment" : "The title of the button that goes to the next page",
+      "isCommentAutoGenerated" : true
+    },
+    "Next Chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Următorul capitol"
+          }
+        }
+      }
+    },
+    "Next result" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rezultatul următor"
+          }
+        }
+      }
+    },
+    "Next sentence" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Propoziția următoare"
+          }
+        }
+      }
+    },
+    "Nice" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Super"
+          }
+        }
+      }
+    },
+    "Night owl" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasăre de noapte"
+          }
+        }
+      }
+    },
+    "No Matches" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicio potrivire"
+          }
+        }
+      }
+    },
+    "No Series" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicio serie"
+          }
+        }
+      }
+    },
+    "No bookmarks in this chapter." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niciun semn de carte în acest capitol."
+          }
+        }
+      }
+    },
+    "No connection - your downloads still open" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fără conexiune — descărcările tale tot se deschid"
+          }
+        }
+      }
+    },
+    "No flags yet" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niciun semn încă"
+          }
+        }
+      }
+    },
+    "No genres on this server." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niciun gen pe acest server."
+          }
+        }
+      }
+    },
+    "No goal set. Pick one in Settings." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niciun obiectiv setat. Alege unul în Setări."
+          }
+        }
+      }
+    },
+    "No highlights yet" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niciun pasaj marcat încă"
+          }
+        }
+      }
+    },
+    "No series match these filters." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicio serie nu se potrivește cu aceste filtre."
+          }
+        }
+      }
+    },
+    "No server needed. A small library of sample comics, a book and a PDF, kept on this device." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nu ai nevoie de server. O mică bibliotecă de benzi desenate, o carte și un PDF, păstrate pe acest dispozitiv."
+          }
+        }
+      }
+    },
+    "Normal" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normal"
+          }
+        }
+      }
+    },
+    "Not earned yet" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Încă necâștigat"
+          }
+        }
+      }
+    },
+    "Not signed in." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neautentificat."
+          }
+        }
+      }
+    },
+    "Note" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notiță"
+          }
+        }
+      }
+    },
+    "Notes" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notițe"
+          }
+        }
+      }
+    },
+    "Nothing Counted Yet" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimic numărat încă"
+          }
+        }
+      }
+    },
+    "Nothing downloaded yet" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimic descărcat încă"
+          }
+        }
+      }
+    },
+    "Nothing here yet." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimic aici încă."
+          }
+        }
+      }
+    },
+    "Nothing is downloading right now" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimic nu se descarcă acum"
+          }
+        }
+      }
+    },
+    "Nothing is sent to the developer. Klover has no analytics, no ads and no tracking." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimic nu este trimis dezvoltatorului. Klover nu are analiză de utilizare, reclame sau urmărire."
+          }
+        }
+      }
+    },
+    "Nothing read in the last seven days yet." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimic citit în ultimele șapte zile încă."
+          }
+        }
+      }
+    },
+    "Nothing read to the end yet" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimic citit până la final încă"
+          }
+        }
+      }
+    },
+    "Nothing to Read Yet" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nimic de citit încă"
+          }
+        }
+      }
+    },
+    "Notifications" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notificări"
+          }
+        }
+      }
+    },
+    "Notifications about new chapters are made on this device. No push service is used." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notificările despre capitole noi sunt create pe acest dispozitiv. Nu se folosește niciun serviciu push."
+          }
+        }
+      }
+    },
+    "Notifications are blocked" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notificările sunt blocate"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oprit"
+          }
+        }
+      }
+    },
+    "On a roll" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pe val"
+          }
+        }
+      }
+    },
+    "On hiatus" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În pauză"
+          }
+        }
+      }
+    },
+    "On this device" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pe acest dispozitiv"
+          }
+        }
+      }
+    },
+    "Ongoing" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În desfășurare"
+          }
+        }
+      }
+    },
+    "Open an issue" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deschide o problemă"
+          }
+        }
+      }
+    },
+    "Open series" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deschide seria"
+          }
+        }
+      }
+    },
+    "OpenDyslexic" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OpenDyslexic"
+          }
+        }
+      }
+    },
+    "Orientation" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orientare"
+          }
+        }
+      }
+    },
+    "Outline the panels it finds" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conturează panourile găsite"
+          }
+        }
+      }
+    },
+    "PDF" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF"
+          }
+        }
+      }
+    },
+    "PDFKit" : {
+      "comment" : "A library used to display and print PDFs.",
+      "isCommentAutoGenerated" : true
+    },
+    "PDFs" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF-uri"
+          }
+        }
+      }
+    },
+    "Page" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagină"
+          }
+        }
+      }
+    },
+    "Page %lld" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina %lld"
+          }
+        }
+      }
+    },
+    "Page %lld of %lld" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina %1$lld din %2$lld"
+          }
+        }
+      }
+    },
+    "Page colour" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Culoarea paginii"
+          }
+        }
+      }
+    },
+    "Page turn" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Întoarcerea paginii"
+          }
+        }
+      }
+    },
+    "Pages" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagini"
+          }
+        }
+      }
+    },
+    "Pages %lld–%lld" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paginile %1$lld–%2$lld"
+          }
+        }
+      }
+    },
+    "Pages on screen" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagini pe ecran"
+          }
+        }
+      }
+    },
+    "Pages to preload" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagini de încărcat dinainte"
+          }
+        }
+      }
+    },
+    "Paragraph spacing" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spațiere între paragrafe"
+          }
+        }
+      }
+    },
+    "Partly downloaded" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descărcat parțial"
+          }
+        }
+      }
+    },
+    "Password" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parolă"
+          }
+        }
+      }
+    },
+    "Pause" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Întrerupe"
+          }
+        }
+      }
+    },
+    "Pause all" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Întrerupe tot"
+          }
+        }
+      }
+    },
+    "Paused" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Întrerupt"
+          }
+        }
+      }
+    },
+    "Person" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Persoană"
+          }
+        }
+      }
+    },
+    "Pick up where you left off" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuă de unde ai rămas"
+          }
+        }
+      }
+    },
+    "Picks direction and style per series from its tags and pages. Off: use the choices below." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alege direcția și stilul pentru fiecare serie, după etichete și pagini. Oprit: folosește alegerile de mai jos."
+          }
+        }
+      }
+    },
+    "Picture" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poză"
+          }
+        }
+      }
+    },
+    "Place in the book" : {
+      "comment" : "A label for a slider that lets the user choose a location in a book.",
+      "isCommentAutoGenerated" : true
+    },
+    "Planning" : {
+      "comment" : "The status of a track entry when the user is planning to watch the media.",
+      "isCommentAutoGenerated" : true
+    },
+    "Play" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redă"
+          }
+        }
+      }
+    },
+    "Press and hold a word, then choose Highlight or Note." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ține apăsat pe un cuvânt, apoi alege Marcare sau Notă."
+          }
+        }
+      }
+    },
+    "Previous" : {
+      "comment" : "The title of the button that goes to the previous page",
+      "isCommentAutoGenerated" : true
+    },
+    "Previous Chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capitolul anterior"
+          }
+        }
+      }
+    },
+    "Previous result" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rezultatul anterior"
+          }
+        }
+      }
+    },
+    "Previous sentence" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Propoziția anterioară"
+          }
+        }
+      }
+    },
+    "Privacy" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confidențialitate"
+          }
+        }
+      }
+    },
+    "Profile" : {},
+    "Profiles" : {
+      "comment" : "A button that opens a sheet to select a profile.",
+      "isCommentAutoGenerated" : true
+    },
+    "Progress" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Progres"
+          }
+        }
+      }
+    },
+    "Progress on covers" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Progres pe coperte"
+          }
+        }
+      }
+    },
+    "Pure black in the dark theme, saves battery on OLED" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Negru pur în tema întunecată, economisește baterie pe OLED"
+          }
+        }
+      }
+    },
+    "Rating" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notă"
+          }
+        }
+      }
+    },
+    "Re-reading" : {
+      "comment" : "Label for a track status when the user is re-reading a track.",
+      "isCommentAutoGenerated" : true
+    },
+    "Reach your weekly goal" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atinge obiectivul săptămânal"
+          }
+        }
+      }
+    },
+    "Read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citite"
+          }
+        }
+      }
+    },
+    "Read Again" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citește din nou"
+          }
+        }
+      }
+    },
+    "Read Aloud" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citire cu voce tare"
+          }
+        }
+      }
+    },
+    "Read a minute to start a streak" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citește un minut ca să începi o serie"
+          }
+        }
+      }
+    },
+    "Read this before you share it. It can hold private details." : {
+      "comment" : "A warning label above the diagnostic report.",
+      "isCommentAutoGenerated" : true
+    },
+    "Reader" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cititor"
+          }
+        }
+      }
+    },
+    "Reader Settings" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setările cititorului"
+          }
+        }
+      }
+    },
+    "Reader Tools" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrumente de citire"
+          }
+        }
+      }
+    },
+    "Reader tools" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrumente de citire"
+          }
+        }
+      }
+    },
+    "Reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În curs de citire"
+          }
+        }
+      }
+    },
+    "Reading estimate" : {
+      "comment" : "A heading for the reading estimate section in the About screen.",
+      "isCommentAutoGenerated" : true
+    },
+    "Reading leaves no trace: no progress sent or kept, and nothing counts for stats or time left." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citirea nu lasă urme: nu se trimite și nu se păstrează progresul, iar nimic nu contează pentru statistici sau pentru timpul rămas."
+          }
+        }
+      }
+    },
+    "Reading stats" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statistici de citire"
+          }
+        }
+      }
+    },
+    "Real volume covers" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coperți reale de volum"
+          }
+        }
+      }
+    },
+    "Recently Added" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adăugate recent"
+          }
+        }
+      }
+    },
+    "Recently Updated" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizate recent"
+          }
+        }
+      }
+    },
+    "Recently added" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adăugate recent"
+          }
+        }
+      }
+    },
+    "Recently updated" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizate recent"
+          }
+        }
+      }
+    },
+    "Reduced" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redusă"
+          }
+        }
+      }
+    },
+    "Release year" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anul lansării"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge"
+          }
+        }
+      }
+    },
+    "Remove %@?" : {
+      "comment" : "A confirmation dialog that asks the user to confirm the removal of a profile.",
+      "isCommentAutoGenerated" : true
+    },
+    "Remove Bookmark" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimină semnul de carte"
+          }
+        }
+      }
+    },
+    "Remove Download" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge descărcarea"
+          }
+        }
+      }
+    },
+    "Remove Downloads" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge descărcările"
+          }
+        }
+      }
+    },
+    "Remove Photo" : {
+      "comment" : "A button that removes a profile's photo.",
+      "isCommentAutoGenerated" : true
+    },
+    "Remove a chapter once you have read it to the end" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge un capitol după ce l-ai citit până la capăt"
+          }
+        }
+      }
+    },
+    "Remove chapters that smart downloads fetched once you have read them." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge capitolele aduse prin descărcări inteligente după ce le-ai citit."
+          }
+        }
+      }
+    },
+    "Remove from Want to Read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scoate din De citit"
+          }
+        }
+      }
+    },
+    "Remove from my list" : {
+      "comment" : "A button that removes a tracked entry from the user's AniList.",
+      "isCommentAutoGenerated" : true
+    },
+    "Remove highlight" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimină evidențierea"
+          }
+        }
+      }
+    },
+    "Removing a profile deletes everything Klover kept for it on this device. Deleting the app removes the rest. A backup is a file you export yourself, and only you decide where it goes." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminarea unui profil șterge tot ce a păstrat Klover pentru el pe acest dispozitiv. Ștergerea aplicației îl elimină pe restul. O copie de rezervă este un fișier pe care îl exporți tu, iar tu decizi unde ajunge."
+          }
+        }
+      }
+    },
+    "Report a problem" : {
+      "comment" : "A button that opens a new sheet for reporting problems.",
+      "isCommentAutoGenerated" : true
+    },
+    "Reset" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resetează"
+          }
+        }
+      }
+    },
+    "Reset options" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resetezi opțiunile?"
+          }
+        }
+      }
+    },
+    "Reset options?" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resetezi opțiunile?"
+          }
+        }
+      }
+    },
+    "Reset stats" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resetează statisticile"
+          }
+        }
+      }
+    },
+    "Reset the image" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resetează imaginea"
+          }
+        }
+      }
+    },
+    "Reset your reading stats?" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resetezi statisticile de citire?"
+          }
+        }
+      }
+    },
+    "Restore an export into this account." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaurează un export în acest cont."
+          }
+        }
+      }
+    },
+    "Resume" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reîncepe"
+          }
+        }
+      }
+    },
+    "Resume all" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reia totul"
+          }
+        }
+      }
+    },
+    "Right to Left" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De la dreapta la stânga"
+          }
+        }
+      }
+    },
+    "Sans" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sans"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvează"
+          }
+        }
+      }
+    },
+    "Say why you marked this page." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spune de ce ai marcat această pagină."
+          }
+        }
+      }
+    },
+    "Score: %lld" : {
+      "comment" : "A stepper that lets the user set a score for a media. The first argument is the current score, which is divided by 10 for display. The second argument is the new score, which is multiplied",
+      "isCommentAutoGenerated" : true
+    },
+    "Screen" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ecran"
+          }
+        }
+      }
+    },
+    "Search" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Căutare"
+          }
+        }
+      }
+    },
+    "Search AniList" : {
+      "comment" : "A label for a search bar in a track sheet.",
+      "isCommentAutoGenerated" : true
+    },
+    "Search Series" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caută serii"
+          }
+        }
+      }
+    },
+    "Search the book" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caută în carte"
+          }
+        }
+      }
+    },
+    "Searching…" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se caută…"
+          }
+        }
+      }
+    },
+    "Seasonal events" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evenimente sezoniere"
+          }
+        }
+      }
+    },
+    "Section %lld" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Secțiunea %lld"
+          }
+        }
+      }
+    },
+    "Section %lld of %lld" : {
+      "comment" : "A subheading showing the section and fraction of a book that the user is currently reading. The first argument is the section number, starting at 1. The second argument is the fraction of the section, between 0 and 1.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Section %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Section %lld of %lld · page %lld of %lld" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Secțiunea %1$lld din %2$lld · pagina %3$lld din %4$lld"
+          }
+        }
+      }
+    },
+    "Serif" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serif"
+          }
+        }
+      }
+    },
+    "Server" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setări"
+          }
+        }
+      }
+    },
+    "Shape" : {
+      "comment" : "A section in the profile editor for selecting the user's profile shape.",
+      "isCommentAutoGenerated" : true
+    },
+    "Share" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distribuie"
+          }
+        }
+      }
+    },
+    "Share all" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distribuie tot"
+          }
+        }
+      }
+    },
+    "Share your year" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distribuie-ți anul"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arată"
+          }
+        }
+      }
+    },
+    "Show page number" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arată numărul paginii"
+          }
+        }
+      }
+    },
+    "Show series names" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arată numele seriilor"
+          }
+        }
+      }
+    },
+    "Show the first page alone, like a printed book" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arată prima pagină singură, ca într-o carte tipărită"
+          }
+        }
+      }
+    },
+    "Shows made-up covers instead of loading them. Hold a cover to load it anyway." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arată coperte false în loc să le încarce. Ține apăsat pe o copertă ca să o încarci oricum."
+          }
+        }
+      }
+    },
+    "Side margins" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Margini laterale"
+          }
+        }
+      }
+    },
+    "Sign In" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conectare"
+          }
+        }
+      }
+    },
+    "Sign In With" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autentificare cu"
+          }
+        }
+      }
+    },
+    "Sign Out" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ieși din cont"
+          }
+        }
+      }
+    },
+    "Sign in to your Kavita server." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autentifică-te pe serverul tău Kavita."
+          }
+        }
+      }
+    },
+    "Sign out of this server?" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Te deconectezi de la acest server?"
+          }
+        }
+      }
+    },
+    "Signed in as" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conectat ca"
+          }
+        }
+      }
+    },
+    "Signing in to AniList didn't work." : {},
+    "Skimmed" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Răsfoit"
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Omite"
+          }
+        }
+      }
+    },
+    "Sleep timer" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cronometru de somn"
+          }
+        }
+      }
+    },
+    "Slow" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lent"
+          }
+        }
+      }
+    },
+    "Smart" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inteligent"
+          }
+        }
+      }
+    },
+    "Smart downloads" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descărcari inteligente"
+          }
+        }
+      }
+    },
+    "Something Went Wrong" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ceva nu a mers bine"
+          }
+        }
+      }
+    },
+    "Something went wrong signing in." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ceva nu a mers la autentificare."
+          }
+        }
+      }
+    },
+    "Sort" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sortează"
+          }
+        }
+      }
+    },
+    "Sort By" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sortează după"
+          }
+        }
+      }
+    },
+    "Sort by" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sortează după"
+          }
+        }
+      }
+    },
+    "Source code" : {
+      "comment" : "A link to the source code of the app.",
+      "isCommentAutoGenerated" : true
+    },
+    "Special" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Special"
+          }
+        }
+      }
+    },
+    "Specials" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speciale"
+          }
+        }
+      }
+    },
+    "Speed" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Viteză"
+          }
+        }
+      }
+    },
+    "St. Patrick's Day" : {
+      "comment" : "Name of the holiday for which the user can choose St. Patrick's Day.",
+      "isCommentAutoGenerated" : true
+    },
+    "Start Reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Începe să citești"
+          }
+        }
+      }
+    },
+    "Start tab" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fila de pornire"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stare"
+          }
+        }
+      }
+    },
+    "Still learning" : {
+      "comment" : "A description of the accuracy of the time-left estimate.",
+      "isCommentAutoGenerated" : true
+    },
+    "Stood like a laptop, the page stays in the upper half and the controls move to the lower. Held open like a book, books and comics show two pages." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Când telefonul stă ca un laptop, pagina rămâne în jumătatea de sus, iar comenzile trec în cea de jos. Deschis ca o carte, cărțile și benzile desenate arată două pagini."
+          }
+        }
+      }
+    },
+    "Stop reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oprește citirea"
+          }
+        }
+      }
+    },
+    "Stop reading aloud" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oprește citirea cu voce tare"
+          }
+        }
+      }
+    },
+    "Stops at the end of the chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se oprește la sfârșitul capitolului"
+          }
+        }
+      }
+    },
+    "Storage" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stocare"
+          }
+        }
+      }
+    },
+    "Style" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stil"
+          }
+        }
+      }
+    },
+    "Swaps a volume cover that is missing, or only a page of the manga, for the real cover. Pages only leaves colour covers alone, Always uses MangaDex whenever it has one. Only manga, comic and light novel libraries are asked, and only the series title is sent; nothing is asked with data saver." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Înlocuiește coperta lipsă sau o simplă pagină de manga cu coperta reală. Paginile păstrează copertele color neatinse, folosește mereu MangaDex când are una disponibilă, întreabă doar bibliotecile de manga, benzi desenate și light novel și trimite doar titlul seriei; nu întreabă nimic când este activat data saver."
+          }
+        }
+      }
+    },
+    "SwiftUI and UIKit" : {
+      "comment" : "A library used in the app.",
+      "isCommentAutoGenerated" : true
+    },
+    "System" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistem"
+          }
+        }
+      }
+    },
+    "Tab bar shrink" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Micșorarea barei de file"
+          }
+        }
+      }
+    },
+    "Tabletop mode" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mod pe masă"
+          }
+        }
+      }
+    },
+    "Tag" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etichetă"
+          }
+        }
+      }
+    },
+    "Tap the bookmark in the reader to flag a page." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atinge semnul de carte din cititor ca să marchezi o pagină."
+          }
+        }
+      }
+    },
+    "Tap zone size" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mărimea zonelor de atingere"
+          }
+        }
+      }
+    },
+    "Tap zones" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zone de atingere"
+          }
+        }
+      }
+    },
+    "Ten down" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gata zece"
+          }
+        }
+      }
+    },
+    "Ten hours" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zece ore"
+          }
+        }
+      }
+    },
+    "Text" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text"
+          }
+        }
+      }
+    },
+    "Text size" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mărimea textului"
+          }
+        }
+      }
+    },
+    "That address answered, but it isn't a Kavita server." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresa a răspuns, dar nu este un server Kavita."
+          }
+        }
+      }
+    },
+    "That doesn't look like a server address." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nu pare o adresă de server."
+          }
+        }
+      }
+    },
+    "That file isn't a Klover backup." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acel fișier nu este o copie de rezervă Klover."
+          }
+        }
+      }
+    },
+    "The backup could not be saved." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia de rezervă nu a putut fi salvată."
+          }
+        }
+      }
+    },
+    "The cover you tap flies to the series page" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coperta pe care o atingi zboară spre pagina seriei"
+          }
+        }
+      }
+    },
+    "The line under a title: library, number of new chapters…" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rândul de sub titlu: biblioteca, numărul de capitole noi…"
+          }
+        }
+      }
+    },
+    "The list of chapters you finished is emptied. Your reading statistics and progress are not touched." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista capitolelor terminate va fi golită. Statisticile și progresul tău de citire nu sunt afectate."
+          }
+        }
+      }
+    },
+    "The page follows the voice" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagina urmează vocea"
+          }
+        }
+      }
+    },
+    "The reader font made for dyslexia · SIL Open Font License 1.1" : {
+      "comment" : "The license for the font used in the app.",
+      "isCommentAutoGenerated" : true
+    },
+    "The server answered with an error (%lld)." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serverul a răspuns cu o eroare (%lld)."
+          }
+        }
+      }
+    },
+    "The server's answer wasn't what Klover expected." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Răspunsul serverului nu a fost cel așteptat de Klover."
+          }
+        }
+      }
+    },
+    "The sleep timer ran out." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporizatorul de somn a expirat."
+          }
+        }
+      }
+    },
+    "The strip scrolls by itself. Touch the screen to stop." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Banda derulează singură. Atinge ecranul ca să oprești."
+          }
+        }
+      }
+    },
+    "Theme" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temă"
+          }
+        }
+      }
+    },
+    "These can be slow or wrong. They are off by default." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pot fi lente sau greșite. Sunt oprite implicit."
+          }
+        }
+      }
+    },
+    "These choices are kept for this series only." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aceste alegeri sunt păstrate doar pentru această serie."
+          }
+        }
+      }
+    },
+    "This book has no table of contents." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cartea asta nu are cuprins."
+          }
+        }
+      }
+    },
+    "This chapter has no pages" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acest capitol nu are pagini"
+          }
+        }
+      }
+    },
+    "This device" : {
+      "comment" : "A section in the About screen that lists information about the device the app is running on.",
+      "isCommentAutoGenerated" : true
+    },
+    "This phone has no voice for that language yet. Klover uses the usual one." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acest telefon nu are încă o voce pentru acea limbă. Klover o folosește pe cea obișnuită."
+          }
+        }
+      }
+    },
+    "This profile couldn't sign in" : {
+      "comment" : "A title for an alert that appears when a profile can't sign in.",
+      "isCommentAutoGenerated" : true
+    },
+    "This replaces this account's streak, clovers, stats, bookmarks, settings and profile look with the file's. It cannot be undone." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asta înlocuiește seria, trifoii, statisticile, marcajele, setările și aspectul profilului acestui cont cu cele din fișier. Nu poate fi anulat."
+          }
+        }
+      }
+    },
+    "This series" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Această serie"
+          }
+        }
+      }
+    },
+    "This week" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Săptămâna aceasta"
+          }
+        }
+      }
+    },
+    "This week's goal" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obiectivul acestei săptămâni"
+          }
+        }
+      }
+    },
+    "Tight" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Strânsă"
+          }
+        }
+      }
+    },
+    "Time reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timp de citit"
+          }
+        }
+      }
+    },
+    "Time, pages and streaks are cleared. This cannot be undone." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timpul, paginile și seriile sunt șterse. Nu poate fi anulat."
+          }
+        }
+      }
+    },
+    "Time-left accuracy" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acuratețea timpului rămas"
+          }
+        }
+      }
+    },
+    "Title" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titlu"
+          }
+        }
+      }
+    },
+    "Today" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Azi"
+          }
+        }
+      }
+    },
+    "Top margin" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Margine sus"
+          }
+        }
+      }
+    },
+    "Touch and hold any series and choose Add to Want to Read." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ține apăsat pe o serie și alege Adaugă la De citit."
+          }
+        }
+      }
+    },
+    "Track on AniList" : {
+      "comment" : "A button that tracks a series on AniList.",
+      "isCommentAutoGenerated" : true
+    },
+    "Tracking" : {},
+    "Trim white borders" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taie marginile albe"
+          }
+        }
+      }
+    },
+    "Trim white borders for new series" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taie marginile albe pentru serile noi"
+          }
+        }
+      }
+    },
+    "True black" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Negru real"
+          }
+        }
+      }
+    },
+    "Try Again" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Încearcă din nou"
+          }
+        }
+      }
+    },
+    "Try again" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Încearcă din nou"
+          }
+        }
+      }
+    },
+    "Try the Demo Library" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Încearcă biblioteca demo"
+          }
+        }
+      }
+    },
+    "Turn off" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oprește"
+          }
+        }
+      }
+    },
+    "Turn pages with the volume buttons" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Întoarce paginile cu butoanele de volum"
+          }
+        }
+      }
+    },
+    "Turns grey paper white and faded ink black, page by page." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face hârtia gri albă și cerneala ștearsă neagră, pagină cu pagină."
+          }
+        }
+      }
+    },
+    "Unknown format" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format necunoscut"
+          }
+        }
+      }
+    },
+    "Unlink" : {
+      "comment" : "A button that unlinks a tracked media from AniList.",
+      "isCommentAutoGenerated" : true
+    },
+    "Unread" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Necitit"
+          }
+        }
+      }
+    },
+    "Unread Only" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numai necitite"
+          }
+        }
+      }
+    },
+    "Unstoppable" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De neoprit"
+          }
+        }
+      }
+    },
+    "Up next" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Urmează"
+          }
+        }
+      }
+    },
+    "Use a made-up cover with the title instead of a black and white page of manga panels. A real cover from MangaDex comes first when it has one." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folosește o copertă falsă cu titlul în loc de o pagină alb-negru din manga. O copertă reală de la MangaDex are prioritate, dacă există una."
+          }
+        }
+      }
+    },
+    "Use a made-up cover with the title instead of a page from the book or PDF." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folosește o copertă falsă în loc de o pagină din carte sau PDF."
+          }
+        }
+      }
+    },
+    "Use the book's styles" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folosește stilurile cărții"
+          }
+        }
+      }
+    },
+    "Use the general settings for this series" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folosește setările generale pentru această serie"
+          }
+        }
+      }
+    },
+    "Username" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nume de utilizator"
+          }
+        }
+      }
+    },
+    "Version %@" : {
+      "comment" : "The version of the app.",
+      "isCommentAutoGenerated" : true
+    },
+    "Vertical text" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text vertical"
+          }
+        }
+      }
+    },
+    "Voice language" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limba vocii"
+          }
+        }
+      }
+    },
+    "Vol. %@ · %@" : {
+      "comment" : "The title of a chapter, which is either the chapter number, or the chapter number and the volume number. The argument is the string “Chapter %arg”.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Vol. %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "Volume" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volum"
+          }
+        }
+      }
+    },
+    "Volume %@" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumul %@"
+          }
+        }
+      }
+    },
+    "Volume %@ was added" : {},
+    "Volumes" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume"
+          }
+        }
+      }
+    },
+    "Volumes: %lld%@" : {
+      "comment" : "A stepper that lets the user set the number of volumes they've read.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Volumes: %1$lld%2$@"
+          }
+        }
+      }
+    },
+    "Wait for Wi-Fi so mobile data is not used" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Așteaptă Wi-Fi ca să nu consume date mobile"
+          }
+        }
+      }
+    },
+    "Waiting for Wi-Fi" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Așteaptă Wi-Fi"
+          }
+        }
+      }
+    },
+    "Waiting for a connection" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Așteaptă o conexiune"
+          }
+        }
+      }
+    },
+    "Waiting in line" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Așteaptă la rând"
+          }
+        }
+      }
+    },
+    "Want to Read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De citit"
+          }
+        }
+      }
+    },
+    "Warm tint" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuanță caldă"
+          }
+        }
+      }
+    },
+    "Wear the %@ border" : {
+      "comment" : "A toggle that lets the user choose whether to wear a seasonal border. The argument is the name of the seasonal border.",
+      "isCommentAutoGenerated" : true
+    },
+    "Webtoon" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Webtoon"
+          }
+        }
+      }
+    },
+    "Webtoons" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Webtoon-uri"
+          }
+        }
+      }
+    },
+    "Week streak" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serie de o săptămână"
+          }
+        }
+      }
+    },
+    "Weekly goal" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obiectiv săptămânal"
+          }
+        }
+      }
+    },
+    "Weight" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grosime"
+          }
+        }
+      }
+    },
+    "What stays on this device" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce rămâne pe acest dispozitiv"
+          }
+        }
+      }
+    },
+    "Where a chapter starts is estimated from the page counts MangaDex has, so it may be a page or two off." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Locul în care începe un capitol este estimat după numărul de pagini de pe MangaDex, deci poate diferi cu o pagină sau două."
+          }
+        }
+      }
+    },
+    "Where data goes" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Încotro merg datele"
+          }
+        }
+      }
+    },
+    "Wi-Fi only" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numai Wi-Fi"
+          }
+        }
+      }
+    },
+    "Wide" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Largă"
+          }
+        }
+      }
+    },
+    "Widen to the paragraph" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extinde la paragraf"
+          }
+        }
+      }
+    },
+    "Widen to the sentence" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Extinde la propoziție"
+          }
+        }
+      }
+    },
+    "Word spacing" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spațiere între cuvinte"
+          }
+        }
+      }
+    },
+    "Write a note" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scrie o notă"
+          }
+        }
+      }
+    },
+    "Writer" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scriitor"
+          }
+        }
+      }
+    },
+    "Wrong username or password." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nume de utilizator sau parolă greșite."
+          }
+        }
+      }
+    },
+    "Yesterday" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ieri"
+          }
+        }
+      }
+    },
+    "You were signed out." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ai fost deconectat."
+          }
+        }
+      }
+    },
+    "You'll need your server address and credentials to sign in again." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vei avea nevoie de adresa serverului și de datele de conectare pentru a te conecta din nou."
+          }
+        }
+      }
+    },
+    "You're all caught up" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ești la zi"
+          }
+        }
+      }
+    },
+    "Your %@ in reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citirea ta în %@"
+          }
+        }
+      }
+    },
+    "Your backup was restored." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia de rezervă a fost restaurată."
+          }
+        }
+      }
+    },
+    "Your control" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Controlul tău"
+          }
+        }
+      }
+    },
+    "Your luck" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Norocul tău"
+          }
+        }
+      }
+    },
+    "Your reading time, pages and streak show up here as you read. It all stays on this device." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timpul de citit, paginile și seria apar aici pe măsură ce citești. Totul rămâne pe acest dispozitiv."
+          }
+        }
+      }
+    },
+    "Your server" : {},
+    "Your sign-in is kept in the iOS Keychain. Reading progress, history, bookmarks, highlights, notes, statistics and settings stay on this device." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autentificarea ta este păstrată în Keychain-ul iOS. Progresul la citit, istoricul, semnele de carte, evidențierile, notele, statisticile și setările rămân pe acest dispozitiv."
+          }
+        }
+      }
+    },
+    "Your streak, clovers, stats, bookmarks and settings in one file." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seria ta, trifoii, statisticile, marcajele și setările într-un singur fișier."
+          }
+        }
+      }
+    },
+    "Your week" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Săptămâna ta"
+          }
+        }
+      }
+    },
+    "Your year" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anul tău"
+          }
+        }
+      }
+    },
+    "Zooms a comic page to one panel at a time. Tap the edges to go to the next panel." : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mărește o pagină de benzi desenate, un cadru pe rând. Atinge marginile ca să treci la următorul cadru."
+          }
+        }
+      }
+    },
+    "can't reach the server" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nu se poate ajunge la server"
+          }
+        }
+      }
+    },
+    "chapter" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capitol"
+          }
+        }
+      }
+    },
+    "chapters" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capitole"
+          }
+        }
+      }
+    },
+    "day read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zi citită"
+          }
+        }
+      }
+    },
+    "days read" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "de zile citite"
+          }
+        }
+      }
+    },
+    "hour of reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "oră de citit"
+          }
+        }
+      }
+    },
+    "hours of reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "de ore de citit"
+          }
+        }
+      }
+    },
+    "iOS" : {
+      "comment" : "The iOS version of the device.",
+      "isCommentAutoGenerated" : true
+    },
+    "kavita.example.com" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kavita.exemplu.ro"
+          }
+        }
+      }
+    },
+    "learning · %lld of %lld checked" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "în curs de învățare · %1$lld din %2$lld verificate"
+          }
+        }
+      }
+    },
+    "longest streak (days)" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cea mai lungă serie (zile)"
+          }
+        }
+      }
+    },
+    "minute of reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "minut de citit"
+          }
+        }
+      }
+    },
+    "minutes of reading" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "de minute de citit"
+          }
+        }
+      }
+    },
+    "not allowed, sign in again" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "acces neautorizat, conectează-te din nou"
+          }
+        }
+      }
+    },
+    "not enough storage space" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "spațiu de stocare insuficient"
+          }
+        }
+      }
+    },
+    "not found on the server" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nu a fost găsit pe server"
+          }
+        }
+      }
+    },
+    "page" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagină"
+          }
+        }
+      }
+    },
+    "pages" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pagini"
+          }
+        }
+      }
+    },
+    "something went wrong" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ceva nu a mers bine"
+          }
+        }
+      }
+    },
+    "the server had a problem" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "serverul a avut o problemă"
+          }
+        }
+      }
+    },
+    "within ±%lld%% · %lld checked" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "în limita a ±%1$lld%% · %2$lld verificate"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}

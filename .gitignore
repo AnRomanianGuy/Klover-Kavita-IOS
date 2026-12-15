@@ -1,0 +1,20 @@
+# macOS and the external drive's AppleDouble files
+.DS_Store
+._*
+
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+
+# local
+Tools/*.missing.txt
+
+# release notes with my own team ids, builds and archives: not source
+APP_STORE.md
+TESTFLIGHT.md
+*.ipa
+*.xcarchive
+release/
+

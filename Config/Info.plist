@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Only the system's own encryption (HTTPS, Keychain) is used, which is exempt from export documentation -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 AnRomanianGuy</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.books</string>
+	<!-- Kavita servers at home are usually plain http on the LAN, and the address is the user's to choose: Klover cannot know
+	     the hosts ahead of time, so it cannot list them as exceptions. It tries https first and says so when a server is plain http. -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<!-- your AniList API client id (anilist.co/settings/developer, redirect klover://anilist-auth); tracking is off without one -->
+	<key>AniListClientID</key>
+	<string>$(ANILIST_CLIENT_ID)</string>
+	<!-- the first frames while the app starts: the app's green and its leaf, never an empty black screen -->
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+		<key>UIImageName</key>
+		<string>LaunchLogo</string>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>fetch</string>
+	</array>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.AnRomanianGuy.Klover.newChapters</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Klover connects to your Kavita server, which may be on your home network.</string>
+</dict>
+</plist>
