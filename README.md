@@ -9,6 +9,7 @@ reading on foldables.
 [![Swift](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](#building)
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-and%20UIKit-0A84FF?logo=swift&logoColor=white)](#building)
 [![Works with Kavita](https://img.shields.io/badge/works%20with-Kavita-1f6feb)](https://www.kavitareader.com/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
 [![Status](https://img.shields.io/badge/status-solo%20project%2C%20in%20active%20development-orange)](#not-done-yet)
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G8U22C9CH6)
 
@@ -177,4 +178,4 @@ License 1.1 (`Klover/Resources/Licenses`).
 
 ## License
 
-Copyright © 2026 AnRomanianGuy.
+Copyright © 2026 AnRomanianGuy. Licensed under the [Apache License 2.0](LICENSE), like the Android app.
