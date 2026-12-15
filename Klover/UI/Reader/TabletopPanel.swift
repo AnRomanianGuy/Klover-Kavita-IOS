@@ -3,7 +3,7 @@ import SwiftUI
 // The lower half of the reader when a foldable is stood like a laptop (the screen above, a flat half below): the page stays in the upper
 // half, and everything that would sit over it is here, within reach of the thumbs: where you are, a slider, the chapters and big buttons
 // for the pages before and after.
-struct TabletopPanel<Pills: View, Position: View, Bar: View>: View {
+struct TabletopPanel<Pills: View, Tools: View, Position: View, Bar: View>: View {
     let title: String
     let subtitle: String
     let rtl: Bool
@@ -16,6 +16,8 @@ struct TabletopPanel<Pills: View, Position: View, Bar: View>: View {
     let onPrevious: () -> Void
     let onNext: () -> Void
     @ViewBuilder var pills: () -> Pills
+    // what the toolbar holds in the normal layout: contents, search and the rest
+    @ViewBuilder var tools: () -> Tools
     @ViewBuilder var position: () -> Position
     @ViewBuilder var bar: () -> Bar
 
@@ -35,6 +37,11 @@ struct TabletopPanel<Pills: View, Position: View, Bar: View>: View {
                     .accessibilityLabel("Reader Settings")
             }
             pills()
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) { tools() }
+                    .buttonStyle(.bordered).buttonBorderShape(.capsule).controlSize(.regular)
+                    .padding(.horizontal, 2)
+            }
             HStack(spacing: 8) {
                 chapterButton(rtl ? nextChapter : previousChapter, system: rtl ? "chevron.right.2" : "chevron.left.2", label: rtl ? "Next Chapter" : "Previous Chapter")
                 position()

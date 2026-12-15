@@ -11,6 +11,7 @@ reading on foldables.
 [![Works with Kavita](https://img.shields.io/badge/works%20with-Kavita-1f6feb)](https://www.kavitareader.com/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
 [![Status](https://img.shields.io/badge/status-solo%20project%2C%20in%20active%20development-orange)](#roadmap)
+[![TestFlight](https://img.shields.io/badge/TestFlight-in%20progress-lightgrey?logo=apple&logoColor=white)](#how-to-get-it)
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G8U22C9CH6)
 
 <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-IPA%20from%20Releases-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download the IPA from Releases" height="48"></a>
@@ -32,6 +33,25 @@ Klover is not affiliated with Kavita. You need a Kavita server to use it, or you
 Klover was built with an AI coding assistant, [Claude Code](https://claude.com/claude-code). I decide what the app does,
 test it and review every change, but a large share of the code was written by the assistant. See
 [AI assistance](#ai-assistance).
+
+<details open>
+<summary><b>Contents</b></summary>
+
+- [What's new in 1.0](#whats-new-in-10)
+- [Screenshots](#screenshots)
+- [Features](#features)
+- [Privacy](#privacy)
+- [Requirements](#requirements)
+- [How to get it](#how-to-get-it)
+- [Building](#building)
+- [Roadmap](#roadmap)
+- [Known issues](#known-issues)
+- [AI assistance](#ai-assistance)
+- [Contributing](#contributing)
+- [Translating](#translating)
+- [License](#license)
+
+</details>
 
 ## What's new in 1.0
 
@@ -197,7 +217,9 @@ over the old one and your data stays. Release notes for every version are on the
 
 - **Build it yourself.** Open `Klover.xcodeproj` in Xcode, choose your team under *Signing & Capabilities*, plug in your
   phone and run. See [Building](#building).
-- **TestFlight and the App Store.** Not yet. If they open, the link will be here.
+- **TestFlight: in progress.** A public beta is going through Apple's review. When it is approved, the link will be here, and
+  you will be able to install and update Klover without signing anything yourself. Until then, use the IPA above.
+- **The App Store.** Not yet.
 
 No server? On the sign-in screen tap **Try the Demo Library**. It needs no network.
 
@@ -265,7 +287,7 @@ Next, roughly in this order. These are ideas, not promises, and there are no dat
 - [x] A demo library you can try without a server
 - [x] A first translation: Romanian
 - [ ] **More testing on real iPhones, on iOS 18 to 26, on real foldables and tablets, and against more Kavita versions**
-- [ ] A TestFlight build, and then the App Store
+- [ ] **A TestFlight beta (in progress, waiting for Apple's review)**, and then the App Store
 - [ ] Home-screen widgets: continue reading and streak
 - [ ] Embedded fonts in EPUB (`@font-face`)
 - [ ] Menus and sheets kept off the fold on a foldable

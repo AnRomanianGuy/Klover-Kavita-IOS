@@ -134,9 +134,27 @@ struct ReaderScreen: View {
             onOpenChapter: { app.reading = ReaderTarget(chapterId: $0) },
             onPrevious: { step(-1, reader, loaded) }, onNext: { step(1, reader, loaded) },
             pills: { pills(reader, loaded) },
+            tools: { panelTools(reader, loaded) },
             position: { footer(reader, loaded) },
             bar: { infoBar(reader, loaded) },
         )
+    }
+
+    // the buttons the top bar has in the normal layout, which the lower half carries when the bar is put away
+    @ViewBuilder
+    private func panelTools(_ reader: ReaderModel, _ loaded: ReaderModel.Loaded) -> some View {
+        if loaded.format == .epub {
+            Button("Contents", systemImage: "list.bullet") { showContents = true }
+            Button("Search", systemImage: "magnifyingglass") { showSearch = true }
+            Button("Text", systemImage: "textformat.size") { showBookSettings = true }
+            Button("Listen", systemImage: "speaker.wave.2") { book?.listen() }
+        } else {
+            Button("Chapters", systemImage: "list.bullet") { showChapters = true }
+        }
+        Button(reader.isBookmarked ? "Remove Bookmark" : "Bookmark", systemImage: reader.isBookmarked ? "bookmark.fill" : "bookmark") {
+            if reader.toggleBookmark() { askNote = true }
+        }
+        Button("Tools", systemImage: "moon.zzz") { showTools = true }
     }
 
     // a page back or on, as the big buttons do it
