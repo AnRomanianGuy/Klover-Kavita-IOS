@@ -28,9 +28,9 @@ readers, the same offline reading and the same quiet little garden of clovers on
 app to look like it belongs there: SwiftUI and UIKit, no third-party packages, no web views (the EPUB reader draws its
 own pages), and the Liquid Glass look on iOS 26 and later, with the earlier system materials on iOS 18 to 25.
 
-Klover is not affiliated with Kavita. You need a Kavita server to use it, or you can try the built-in demo library.
+>Klover is not affiliated with Kavita. You need a Kavita server to use it, or you can try the built-in demo library.
 
-Klover was built with an AI coding assistant, [Claude Code](https://claude.com/claude-code). I decide what the app does,
+>Klover was built with an AI coding assistant, [Claude Code](https://claude.com/claude-code). I decide what the app does,
 test it and review every change, but a large share of the code was written by the assistant. See
 [AI assistance](#ai-assistance).
 
