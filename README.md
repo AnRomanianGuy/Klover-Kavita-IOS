@@ -246,8 +246,9 @@ xcodebuild -project Klover.xcodeproj -scheme Klover -configuration Release -dest
 To make the IPA, copy the built `Klover_Kavita.app` into a folder named `Payload` and zip it:
 `mkdir Payload && cp -R Klover_Kavita.app Payload/Klover.app && zip -qry Klover-1.0.ipa Payload`.
 
-- **AniList** needs your own client id (anilist.co/settings/developer, redirect `klover://anilist-auth`): set the
-  `ANILIST_CLIENT_ID` build setting. Tracking is off without one.
+- **AniList** uses a client id from anilist.co/settings/developer (redirect `klover://anilist-auth`), set in the
+  `ANILIST_CLIENT_ID` build setting. If you build your own copy, register your own client and put its id there. Tracking
+  is off without one.
 - **The demo library** is `Klover/Core/Demo/DemoLibrary.swift`, a small Kavita that lives inside the app, ported from the
   fake server I use to test the Android app. It also has a style-test book (series 35) and a one-file omnibus (series 34).
 - **Strings** are in `Klover/Localizable.xcstrings`. `Tools/make_localizable.py` builds the Romanian text from the Android

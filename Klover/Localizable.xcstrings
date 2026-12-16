@@ -4320,6 +4320,16 @@
         }
       }
     },
+    "Read the full privacy policy" : {
+      "localizations" : {
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Citește politica de confidențialitate completă"
+          }
+        }
+      }
+    },
     "Read a minute to start a streak" : {
       "localizations" : {
         "ro" : {

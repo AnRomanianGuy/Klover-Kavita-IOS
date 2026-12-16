@@ -18,6 +18,11 @@ struct PrivacyView: View {
             Section("Your control") {
                 Text("Removing a profile deletes everything Klover kept for it on this device. Deleting the app removes the rest. A backup is a file you export yourself, and only you decide where it goes.")
             }
+            Section {
+                if let url = URL(string: "https://anromanianguy.github.io/Klover-Kavita-IOS/privacy-policy.html") {
+                    Link(destination: url) { Label("Read the full privacy policy", systemImage: "safari") }
+                }
+            }
         }
         .navigationTitle("Privacy")
         .navigationBarTitleDisplayMode(.inline)
