@@ -36,6 +36,8 @@ private struct AppStyle: ViewModifier {
             .tint(settings.tint)
             .fontDesign(settings.fontDesign)
             .preferredColorScheme(settings.colorScheme)
+            // read here, above the override, so this is the system's own appearance
+            .onChange(of: scheme) { AppearanceWatch.shared.changed() }
             .transaction { if settings.v.motionStyle == .reduced { $0.animation = nil } }
     }
 }

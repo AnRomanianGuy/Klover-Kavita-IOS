@@ -27,6 +27,14 @@ struct SelectionInfo: Equatable {
 struct BookStyle: Equatable {
     var values: SettingsValues
     var insets: UIEdgeInsets
+    // what the "App" theme resolved to, so a switch between Light and Dark counts as a change of style
+    var appearance: UIUserInterfaceStyle
+
+    init(values: SettingsValues, insets: UIEdgeInsets) {
+        self.values = values
+        self.insets = insets
+        appearance = BookPalette.appearance(values.themeMode)
+    }
     var palette: BookPalette { BookPalette(values: values) }
 }
 

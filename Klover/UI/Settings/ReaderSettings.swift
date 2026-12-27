@@ -222,6 +222,7 @@ struct BookPalette {
         case .light: return .light
         case .dark: return .dark
         case .system:
+            _ = AppearanceWatch.shared.revision   // a change of the system appearance redraws whatever asked
             let screen = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.screen }.first
             return screen?.traitCollection.userInterfaceStyle == .light ? .light : .dark
         }
