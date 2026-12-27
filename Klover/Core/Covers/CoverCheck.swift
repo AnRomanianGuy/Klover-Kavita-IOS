@@ -13,7 +13,7 @@ private nonisolated let ink = 130
 // the shortest line that counts as a panel border, as a share of the page's width or height
 private nonisolated let borderAcross = 0.30
 private nonisolated let borderDown = 0.15
-private nonisolated let maxColourSpread = 20.0
+private nonisolated let maxColourSpread = 8.0
 
 nonisolated func looksLikeTextPage(_ pixels: [UInt32]) -> Bool {
     guard !pixels.isEmpty else { return false }
