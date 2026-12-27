@@ -19,6 +19,7 @@ struct HistoryView: View {
                 if entries.isEmpty {
                     ContentUnavailableView("Nothing read to the end yet", systemImage: "clock",
                                            description: Text("Chapters you finish show up here, a day at a time, so you can find them again."))
+                        .fixedSize(horizontal: false, vertical: true)
                         .listRowBackground(Color.clear)
                 } else {
                     ForEach(groupByDay(entries), id: \.day) { group in
