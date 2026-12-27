@@ -1631,6 +1631,16 @@
         }
       }
     },
+    "Appearance" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外観"
+          }
+        }
+      }
+    },
     "Appearance and reader options return to their defaults. Sign-in and Incognito stay as they are." : {
       "localizations" : {
         "ja" : {
@@ -2876,7 +2886,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "角丸"
+            "value" : "角の形状"
           }
         },
         "ro" : {
@@ -3256,7 +3266,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "読み方向とスタイルを自動判定"
+            "value" : "読む方向とスタイルを自動判定"
           }
         },
         "ro" : {
@@ -3284,7 +3294,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "読み方向"
+            "value" : "読む方向"
           }
         },
         "ro" : {
@@ -6813,7 +6823,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "タグやページから作品ごとに読み方向とスタイルを自動選択します。オフにすると下の設定を使います。"
+            "value" : "タグやページから作品ごとに読む方向とスタイルを自動選択します。オフにすると下の設定を使います。"
           }
         },
         "ro" : {
@@ -9521,7 +9531,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "純黒"
+            "value" : "真っ黒"
           }
         },
         "ro" : {
