@@ -1290,7 +1290,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「読みたい」リストの作品に新しいチャプターが追加されると通知します。1日に数回、音なしでチェックします。"
+            "value" : "「ブックマーク」リストの作品に新しいチャプターが追加されると通知します。1日に数回、音なしでチェックします。"
           }
         },
         "ro" : {
@@ -1480,7 +1480,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「読みたい」に追加"
+            "value" : "「ブックマーク」に追加"
           }
         },
         "ro" : {
@@ -1627,6 +1627,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cheie API"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外観"
           }
         }
       }
@@ -2876,7 +2886,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "角丸"
+            "value" : "角の形状"
           }
         },
         "ro" : {
@@ -3256,7 +3266,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "読み方向とスタイルを自動判定"
+            "value" : "読む方向とスタイルを自動判定"
           }
         },
         "ro" : {
@@ -3284,7 +3294,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "読み方向"
+            "value" : "読む方向"
           }
         },
         "ro" : {
@@ -6813,7 +6823,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "タグやページから作品ごとに読み方向とスタイルを自動選択します。オフにすると下の設定を使います。"
+            "value" : "タグやページから作品ごとに読む方向とスタイルを自動選択します。オフにすると下の設定を使います。"
           }
         },
         "ro" : {
@@ -7323,7 +7333,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最近追加"
+            "value" : "新着"
           }
         },
         "ro" : {
@@ -7339,7 +7349,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最近追加"
+            "value" : "新着"
           }
         },
         "ro" : {
@@ -7355,7 +7365,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最近更新"
+            "value" : "最近の更新"
           }
         },
         "ro" : {
@@ -7371,7 +7381,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "最近更新"
+            "value" : "最近の更新"
           }
         },
         "ro" : {
@@ -7539,7 +7549,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「読みたい」から削除"
+            "value" : "「ブックマーク」から削除"
           }
         },
         "ro" : {
@@ -9451,7 +9461,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "作品を長押しして「『読みたい』に追加」を選びます。"
+            "value" : "作品を長押しして「『ブックマーク』に追加」を選びます。"
           }
         },
         "ro" : {
@@ -9521,7 +9531,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "純黒"
+            "value" : "True black"
           }
         },
         "ro" : {
@@ -10007,7 +10017,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "読みたい"
+            "value" : "ブックマーク"
           }
         },
         "ro" : {
