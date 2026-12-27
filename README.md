@@ -49,6 +49,7 @@ test it and review every change, but a large share of the code was written by th
 - [AI assistance](#ai-assistance)
 - [Contributing](#contributing)
 - [Translating](#translating)
+- [Thanks](#thanks)
 - [License](#license)
 
 </details>
@@ -71,7 +72,7 @@ This is the first release. What is in it:
 - **Chapters inside one file.** A volume that is a single file is split into its chapters from the names of its pages.
 - **The garden.** A clover for every chapter you finish, badges, a weekly goal, a reading streak, a year in reading card,
   and an estimate of the time left that learns how fast you read.
-- **Profiles, backup and about a hundred settings,** in English and Romanian.
+- **Profiles, backup and about a hundred settings,** in English, Romanian and Japanese.
 
 ## Screenshots
 
@@ -167,7 +168,7 @@ This is the first release. What is in it:
 - A bug report you build on the phone and paste into an issue yourself. It shows you the whole text first and sends
   nothing.
 
-Klover is in English and Romanian.
+Klover is in English, Romanian and Japanese. The Japanese translation is by [KiteSilk](https://github.com/KiteSilk).
 
 ## Privacy
 
@@ -291,6 +292,7 @@ Next, roughly in this order. These are ideas, not promises, and there are no dat
 - [x] Tracking on AniList, off until you connect
 - [x] A demo library you can try without a server
 - [x] A first translation: Romanian
+- [x] A Japanese translation, by [KiteSilk](https://github.com/KiteSilk)
 - [ ] **More testing on real iPhones, on iOS 18 to 26, on real foldables and tablets, and against more Kavita versions**
 - [x] A public TestFlight beta
 - [ ] The App Store
@@ -365,13 +367,14 @@ Translations are welcome: the steps are in [Translating](#translating) below.
 
 ## Translating
 
-Klover is in English and Romanian, and you can add your language without writing any code. You can do a language a piece
+Klover is in English, Romanian and Japanese, and you can add your language without writing any code. You can do a language a piece
 at a time: whatever is not translated yet is shown in English, so a half finished translation is still useful.
 
-| Language | Translated |
-|---|---|
-| English | 100% (the original) |
-| Romanian | 87% (574 of 662 texts) |
+| Language | Translated | By |
+|---|---|---|
+| English | 100% (the original) | [AnRomanianGuy](https://github.com/AnRomanianGuy) |
+| Romanian | 86% (577 of 668 texts) | [AnRomanianGuy](https://github.com/AnRomanianGuy) |
+| Japanese | 100% (668 of 668 texts) | [KiteSilk](https://github.com/KiteSilk), reviewed by a native speaker |
 
 1. Fork the repository and clone it. Open `Klover.xcodeproj` in Xcode.
 2. Open `Klover/Localizable.xcstrings`. Xcode shows it as a table of texts with a column for each language.
@@ -382,6 +385,11 @@ at a time: whatever is not translated yet is shown in English, so a half finishe
 5. Open a pull request with the changed `Localizable.xcstrings`, and say who to credit.
 
 `Tools/untranslated.txt` lists the Romanian texts that are still in English.
+
+## Thanks
+
+- [KiteSilk](https://github.com/KiteSilk) wrote the complete Japanese translation (all 668 texts) and reported the book page
+  colour that did not follow the system appearance ([#2](https://github.com/AnRomanianGuy/Klover-Kavita-IOS/issues/2)).
 
 ## License
 
