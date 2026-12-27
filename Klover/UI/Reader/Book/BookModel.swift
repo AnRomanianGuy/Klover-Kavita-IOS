@@ -116,7 +116,7 @@ final class BookModel: BookPageHost {
     }
 
     private static func signature(_ t: BookTypography, _ s: BookStyle) -> String {
-        "\(t.baseSize)|\(t.family.rawValue)|\(t.customFont)|\(t.weight)|\(t.lineHeight)|\(t.justify)|\(t.hyphenate)|\(t.indent)|\(t.paragraphGap)|\(t.letterSpacing)|\(t.wordSpacing)|\(t.bookStyles)|\(t.textRect)|\(t.language)|\(t.vertical)|\(t.verticalEnglish)|\(s.values.bookTheme.rawValue)|\(s.values.bookCustomText)|\(s.values.bookCustomBackground)|\(s.values.bookCustomLink)"
+        "\(t.baseSize)|\(t.family.rawValue)|\(t.customFont)|\(t.weight)|\(t.lineHeight)|\(t.justify)|\(t.hyphenate)|\(t.indent)|\(t.paragraphGap)|\(t.letterSpacing)|\(t.wordSpacing)|\(t.bookStyles)|\(t.textRect)|\(t.language)|\(t.vertical)|\(t.verticalEnglish)|\(s.values.bookTheme.rawValue)|\(BookPalette.appearance(s.values.themeMode).rawValue)|\(s.values.bookCustomText)|\(s.values.bookCustomBackground)|\(s.values.bookCustomLink)"
     }
 
     var background: UIColor { UIColor(style?.palette.background ?? .black) }

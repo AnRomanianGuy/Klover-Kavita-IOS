@@ -34,7 +34,7 @@ struct ReaderScreen: View {
         }
         .animation(.smooth(duration: 0.4), value: reader?.state.isLoading ?? true)
         .foldSettle(tabletop || spread)
-        .preferredColorScheme(.dark)
+        .preferredColorScheme(chromeScheme)
         .statusBarHidden(!ui.chromeVisible && app.settings.v.immersive)
         .persistentSystemOverlays(ui.chromeVisible || !app.settings.v.immersive ? .automatic : .hidden)
         .onGeometryChange(for: CGSize.self) { $0.size } action: { _ in safe = Self.windowInsets(); fullSize = Self.windowBounds() }
@@ -81,11 +81,20 @@ struct ReaderScreen: View {
         case .black: .black
         case .dark: Color(white: 0.12)
         case .paper: Color(argb: 0xFFFAF6EC)
-        case .theme: Color(.systemBackground)
+        case .theme: BookPalette.appBackground(app.settings.v.themeMode)
         }
     }
 
     private var pagerBackground: UIColor { UIColor(backgroundColor) }
+
+    // The bars are drawn over the page, so they follow how light the page is: white text on a white page would vanish. A dark page
+    // (the usual case) keeps them dark.
+    private var chromeScheme: ColorScheme {
+        let page = book?.style != nil ? book!.background : UIColor(backgroundColor)
+        var r: CGFloat = 0, g: CGFloat = 0, b: CGFloat = 0
+        page.resolvedColor(with: UITraitCollection(userInterfaceStyle: .dark)).getRed(&r, green: &g, blue: &b, alpha: nil)
+        return 0.299 * r + 0.587 * g + 0.114 * b > 0.6 ? .light : .dark
+    }
 
     @ViewBuilder
     private func content(_ reader: ReaderModel) -> some View {

@@ -214,9 +214,28 @@ struct BookPalette {
     let text: Color
     let link: Color
 
+    // The reader forces a dark environment for its own chrome, so a dynamic colour read inside it always resolves dark. Anything that
+    // should follow the app (the "App" page colour, the "Theme" reader background) is resolved against this instead: the Theme
+    // setting, or the screen's real appearance when that is System.
+    static func appearance(_ mode: ThemeMode) -> UIUserInterfaceStyle {
+        switch mode {
+        case .light: return .light
+        case .dark: return .dark
+        case .system:
+            let screen = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.screen }.first
+            return screen?.traitCollection.userInterfaceStyle == .light ? .light : .dark
+        }
+    }
+
+    static func appBackground(_ mode: ThemeMode) -> Color {
+        Color(UIColor.systemBackground.resolvedColor(with: UITraitCollection(userInterfaceStyle: appearance(mode))))
+    }
+
     init(values: SettingsValues) {
         switch values.bookTheme {
-        case .app: (background, text, link) = (Color(.systemBackground), .primary, .accentColor)
+        case .app:
+            let traits = UITraitCollection(userInterfaceStyle: Self.appearance(values.themeMode))
+            (background, text, link) = (Color(UIColor.systemBackground.resolvedColor(with: traits)), Color(UIColor.label.resolvedColor(with: traits)), .accentColor)
         case .paper: (background, text, link) = (Color(argb: 0xFFFAF6EC), Color(argb: 0xFF2B2B2B), Color(argb: 0xFF1E6FB8))
         case .sepia: (background, text, link) = (Color(argb: 0xFFF1E4C8), Color(argb: 0xFF4A3B26), Color(argb: 0xFF8A5A1A))
         case .dark: (background, text, link) = (Color(argb: 0xFF1F2430), Color(argb: 0xFFDDE1EA), Color(argb: 0xFF8AB4F8))
