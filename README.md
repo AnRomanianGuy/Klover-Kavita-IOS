@@ -37,6 +37,7 @@ test it and review every change, but a large share of the code was written by th
 <details open>
 <summary><b>Contents</b></summary>
 
+- [What's new in 1.0.1](#whats-new-in-101)
 - [What's new in 1.0](#whats-new-in-10)
 - [Screenshots](#screenshots)
 - [Features](#features)
@@ -53,6 +54,19 @@ test it and review every change, but a large share of the code was written by th
 - [License](#license)
 
 </details>
+
+## What's new in 1.0.1
+
+A small update, with a Japanese translation and two fixes:
+
+- **Japanese.** The whole app is translated by [KiteSilk](https://github.com/KiteSilk), a native speaker. Words that read
+  better in English, such as Light, Dark and True black, are left in English on purpose. Choose it in iOS Settings, or set
+  Klover's own language in *Settings > Apps > Klover*.
+- **Book pages follow Light and Dark Mode.** With the page colour on *App*, an EPUB is white in Light Mode and black in
+  Dark Mode, and it changes by itself when you switch while the book is open. The clock, title and buttons at the top stay
+  readable on a light page, and the Theme setting still wins over the phone's. Comics and manga with *Background: Theme*
+  follow it too.
+- **History.** The title of the empty History screen wraps instead of being cut off, which showed up in Japanese.
 
 ## What's new in 1.0
 
@@ -209,7 +223,7 @@ after 90 days, so keep TestFlight's updates on. If the beta is full, use the IPA
 
 <a href="https://testflight.apple.com/join/Jp17dfCU"><img src="https://img.shields.io/badge/Join-the%20TestFlight%20beta-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Join the TestFlight beta" height="48"></a> <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-IPA%20from%20Releases-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download the IPA from Releases" height="48"></a>
 
-Download `Klover-1.0.ipa` from the [Releases page](../../releases). The IPA is **not signed**: put it on your iPhone with a
+Download `Klover-1.0.1.ipa` from the [Releases page](../../releases). The IPA is **not signed**: put it on your iPhone with a
 sideloading tool that signs it with your own Apple ID, and your data stays on the phone.
 
 - **AltStore** ([altstore.io](https://altstore.io/)) installs it and signs it again every week for you, while your
@@ -373,8 +387,8 @@ at a time: whatever is not translated yet is shown in English, so a half finishe
 | Language | Translated | By |
 |---|---|---|
 | English | 100% (the original) | [AnRomanianGuy](https://github.com/AnRomanianGuy) |
-| Romanian | 86% (577 of 668 texts) | [AnRomanianGuy](https://github.com/AnRomanianGuy) |
-| Japanese | 100% (668 of 668 texts) | [KiteSilk](https://github.com/KiteSilk), reviewed by a native speaker |
+| Romanian | 81% (577 of 708 texts) | [AnRomanianGuy](https://github.com/AnRomanianGuy) |
+| Japanese | 100% (708 of 708 texts) | [KiteSilk](https://github.com/KiteSilk), reviewed by a native speaker |
 
 1. Fork the repository and clone it. Open `Klover.xcodeproj` in Xcode.
 2. Open `Klover/Localizable.xcstrings`. Xcode shows it as a table of texts with a column for each language.
@@ -388,8 +402,13 @@ at a time: whatever is not translated yet is shown in English, so a half finishe
 
 ## Thanks
 
-- [KiteSilk](https://github.com/KiteSilk) wrote the complete Japanese translation (all 668 texts) and reported the book page
+- [KiteSilk](https://github.com/KiteSilk) wrote the complete Japanese translation (all 708 texts) and reported the book page
   colour that did not follow the system appearance ([#2](https://github.com/AnRomanianGuy/Klover-Kavita-IOS/issues/2)).
+  After the release, KiteSilk went through the app on a real iPhone and sent more:
+  the wording refinements and a fix for real covers being swapped for a placeholder
+  ([#3](https://github.com/AnRomanianGuy/Klover-Kavita-IOS/pull/3)), then the 37 setting labels that were missing from
+  every language, the separate theme-picker words, the Downloads chapter count that was never translated, and a streak
+  pill that was unreadable on a light page ([#4](https://github.com/AnRomanianGuy/Klover-Kavita-IOS/pull/4)).
 
 ## License
 
