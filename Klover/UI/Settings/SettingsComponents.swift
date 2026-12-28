@@ -17,7 +17,17 @@ extension SettingChoice {
     }
 }
 
-extension ThemeMode: SettingChoice {}
+extension ThemeMode: SettingChoice {
+    // its own keys for light and dark, so a translation can word the theme picker apart from the page colours,
+    // which share the plain "Dark" key
+    var title: LocalizedStringKey {
+        switch self {
+        case .system: "System"
+        case .light: "Light (theme)"
+        case .dark: "Dark (theme)"
+        }
+    }
+}
 extension CornerStyle: SettingChoice {}
 extension GridSpacing: SettingChoice {}
 extension CoverSize: SettingChoice {}

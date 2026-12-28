@@ -104,7 +104,7 @@ struct DownloadsView: View {
                 .frame(width: 36)
             VStack(alignment: .leading, spacing: 2) {
                 Text(items.first?.seriesName ?? "").lineLimit(1)
-                Text("\(items.count == 1 ? "1 chapter" : "\(items.count) chapters") · \(ByteCountFormatter.string(fromByteCount: items.reduce(0) { $0 + $1.bytes }, countStyle: .file))")
+                Text("\(items.count == 1 ? String(localized: "1 chapter") : String(localized: "\(items.count) chapters")) · \(ByteCountFormatter.string(fromByteCount: items.reduce(0) { $0 + $1.bytes }, countStyle: .file))")
                     .font(.footnote).foregroundStyle(.secondary)
             }
         }

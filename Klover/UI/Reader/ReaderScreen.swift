@@ -357,7 +357,7 @@ struct ReaderScreen: View {
                     let text = streakText(streak)
                     Label(text, systemImage: "flame.fill")
                         .contentTransition(.numericText(countsDown: !streak.todayDone))
-                        .foregroundStyle(streak.atRisk ? Color.orange : Color.white)
+                        .foregroundStyle(streak.atRisk ? Color.orange : Color.primary)
                         .padding(.horizontal, 12).padding(.vertical, 6)
                         .glassSurface(in: .capsule)
                         .animation(.smooth(duration: 0.45), value: text)
